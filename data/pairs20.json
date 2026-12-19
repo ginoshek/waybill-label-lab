@@ -1,0 +1,1735 @@
+[
+ {
+  "case": "p01",
+  "policy": "retry",
+  "trace": "47c3854f61d346b490ea515a81719d67",
+  "answer": {
+   "a": "Elmpond Gate 2",
+   "b": "Elmpond Gate 4"
+  },
+  "measured": {
+   "width_px": {
+    "a": 162.0,
+    "b": 163.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.006699917139485478
+ },
+ {
+  "case": "p01",
+  "policy": "route",
+  "trace": "c74c55b2900b44778147fa27dd8cae82",
+  "answer": {
+   "a": "Elmpond Gate 2",
+   "b": "Elmpond Gate 4"
+  },
+  "measured": {
+   "width_px": {
+    "a": 162.0,
+    "b": 163.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.0005696250591427088,
+  "selected": "original",
+  "choices": {}
+ },
+ {
+  "case": "p02",
+  "policy": "route",
+  "trace": "dfecc420e1a24d75aec9d8e75274cad9",
+  "answer": {
+   "a": "E Juniperhollow",
+   "b": "W Juniperhollow"
+  },
+  "measured": {
+   "width_px": {
+    "a": 157.0,
+    "b": 165.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.006525832926854491,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "East Juniperholl…",
+    "b": "West Juniperhol…"
+   },
+   "edges": {
+    "a": "East Jun…low Pier",
+    "b": "West Ju…ow Pier"
+   },
+   "abbrev": {
+    "a": "E Junipe…low Pier",
+    "b": "W Junip…ow Pier"
+   },
+   "diff": {
+    "a": "E Juniperhollow",
+    "b": "W Juniperhollow"
+   },
+   "core": {
+    "a": "E Juniperhollow",
+    "b": "W Juniperhollow"
+   }
+  }
+ },
+ {
+  "case": "p02",
+  "policy": "retry",
+  "trace": "db9d07ccea744284962b6c09c74e6e63",
+  "answer": {
+   "a": "186.0",
+   "b": "186.0"
+  },
+  "measured": {
+   "width_px": {
+    "a": 56.0,
+    "b": 56.0
+   },
+   "same": true,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "东 juniperhollow 堵",
+     "b": "西 juniperhollow 堵"
+    },
+    "raw": "{\"a\": \"东 juniperhollow 堵\", \"b\": \"西 juniperhollow 堵\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 27,
+     "prompt_tokens": 115,
+     "total_tokens": 142,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.0507
+   },
+   {
+    "answer": {
+     "a": "186.0",
+     "b": "186.0"
+    },
+    "raw": "{\"a\": \"186.0\", \"b\": \"186.0\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 21,
+     "prompt_tokens": 214,
+     "total_tokens": 235,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.2824
+   }
+  ],
+  "elapsed": 2.3359658329281956
+ },
+ {
+  "case": "p03",
+  "policy": "retry",
+  "trace": "f624d0f02cc94702b02d78ae146db5e8",
+  "answer": {
+   "a": "云雾湖公园南入口",
+   "b": "云雾湖公园北入口"
+  },
+  "measured": {
+   "width_px": {
+    "a": 176.0,
+    "b": 176.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "云雾湖公园南入口",
+     "b": "云雾湖公园北入口"
+    },
+    "raw": "{\"a\": \"云雾湖公园南入口\", \"b\": \"云雾湖公园北入口\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 23,
+     "prompt_tokens": 119,
+     "total_tokens": 142,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.6079
+   }
+  ],
+  "elapsed": 1.6148880829568952
+ },
+ {
+  "case": "p03",
+  "policy": "route",
+  "trace": "090d015457844f848db678c940e8ec73",
+  "answer": {
+   "a": "Cloudmoss North",
+   "b": "Cloudmoss S Stop"
+  },
+  "measured": {
+   "width_px": {
+    "a": 174.0,
+    "b": 177.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.027492291992530227,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Cloudmoss Rive…",
+    "b": "Cloudmoss Rive…"
+   },
+   "edges": {
+    "a": "Cloudmo…le Stop",
+    "b": "Cloudmo…le Stop"
+   },
+   "abbrev": {
+    "a": "Cloudmo…le Stop",
+    "b": "Cloudmo…le Stop"
+   },
+   "diff": {
+    "a": "Cloudmoss North",
+    "b": "Cloudmoss S Stop"
+   },
+   "core": {
+    "a": "Cloudmoss North",
+    "b": "Cloudmoss S Stop"
+   }
+  }
+ },
+ {
+  "case": "p04",
+  "policy": "route",
+  "trace": "7e17c499cd2348799b131ea07dd0f426",
+  "answer": {
+   "a": "Birchpool Upper",
+   "b": "Birchpool Lower"
+  },
+  "measured": {
+   "width_px": {
+    "a": 162.0,
+    "b": 164.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.006796792149543762,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Birchpool Statio…",
+    "b": "Birchpool Statio…"
+   },
+   "edges": {
+    "a": "Birchpo…n Upper",
+    "b": "Birchpo…n Lower"
+   },
+   "abbrev": {
+    "a": "Birchpo…n Upper",
+    "b": "Birchpo…n Lower"
+   },
+   "diff": {
+    "a": "Birchpool Upper",
+    "b": "Birchpool Lower"
+   },
+   "core": {
+    "a": "Birchpool Upper",
+    "b": "Birchpool Lower"
+   }
+  }
+ },
+ {
+  "case": "p04",
+  "policy": "retry",
+  "trace": "10151750072947de8f8f0ef2c9d2455c",
+  "answer": {
+   "a": "Birchpool Station Upper",
+   "b": "Birchpool Station Lower"
+  },
+  "measured": {
+   "width_px": {
+    "a": 239.0,
+    "b": 241.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Birchpool Station Upper",
+     "b": "Birchpool Station Lower"
+    },
+    "raw": "{\"a\":\"Birchpool Station Upper\", \"b\":\"Birchpool Station Lower\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 21,
+     "prompt_tokens": 115,
+     "total_tokens": 136,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.2504
+   },
+   {
+    "answer": {
+     "a": "Birchpool Station Upper",
+     "b": "Birchpool Station Lower"
+    },
+    "raw": "{\"a\":\"Birchpool Station Upper\", \"b\":\"Birchpool Station Lower\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 21,
+     "prompt_tokens": 208,
+     "total_tokens": 229,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.653
+   }
+  ],
+  "elapsed": 2.9051703750155866
+ },
+ {
+  "case": "p05",
+  "policy": "retry",
+  "trace": "3a505bef8f0143a38581b17a72dc37af",
+  "answer": {
+   "a": "West Willowquay Waterfront Exhibition Centre",
+   "b": "East Willowquay Waterfront Exhibition Centre"
+  },
+  "measured": {
+   "width_px": {
+    "a": 473.0,
+    "b": 466.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "West Willowquay Waterfront Exhibition Centre",
+     "b": "East Willowquay Waterfront Exhibition Centre"
+    },
+    "raw": "{\"a\":\"West Willowquay Waterfront Exhibition Centre\",\"b\":\"East Willowquay Waterfront Exhibition Centre\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 24,
+     "prompt_tokens": 119,
+     "total_tokens": 143,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.5502
+   },
+   {
+    "answer": {
+     "a": "West Willowquay Waterfront Exhibition Centre",
+     "b": "East Willowquay Waterfront Exhibition Centre"
+    },
+    "raw": "{\"a\": \"West Willowquay Waterfront Exhibition Centre\", \"b\": \"East Willowquay Waterfront Exhibition Centre\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 27,
+     "prompt_tokens": 215,
+     "total_tokens": 242,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.0691
+   }
+  ],
+  "elapsed": 3.621472624829039
+ },
+ {
+  "case": "p05",
+  "policy": "route",
+  "trace": "bcbb37c9b3874907b0ef9abc2e28d517",
+  "answer": {
+   "a": "West Willowquay",
+   "b": "East Willowquay"
+  },
+  "measured": {
+   "width_px": {
+    "a": 174.0,
+    "b": 167.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.03403812483884394,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "West Willowqua…",
+    "b": "East Willowqua…"
+   },
+   "edges": {
+    "a": "West Wil…Centre",
+    "b": "East Wil…Centre"
+   },
+   "abbrev": {
+    "a": "W Willow…Centre",
+    "b": "E Willow…Centre"
+   },
+   "diff": {
+    "a": "West Willowquay",
+    "b": "East Willowquay"
+   },
+   "core": {
+    "a": "West Willowquay",
+    "b": "East Willowquay"
+   }
+  }
+ },
+ {
+  "case": "p06",
+  "policy": "route",
+  "trace": "392a0ed51618478cb2d6efe2bab84ccb",
+  "answer": {
+   "a": "Garden Gate",
+   "b": "Market Gate"
+  },
+  "measured": {
+   "width_px": {
+    "a": 133.0,
+    "b": 130.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Hazelreach Gate",
+     "b": "Hazelreach Market Gate"
+    },
+    "raw": "{\"a\":\"Hazelreach Gate\",\"b\":\"Hazelreach Market Gate\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 17,
+     "prompt_tokens": 113,
+     "total_tokens": 130,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.209
+   }
+  ],
+  "elapsed": 2.2153023751452565,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Hazelreach Gar…",
+    "b": "Hazelreach Mar…"
+   },
+   "edges": {
+    "a": "Hazelre…en Gate",
+    "b": "Hazelre…et Gate"
+   },
+   "abbrev": {
+    "a": "Hazelre…en Gate",
+    "b": "Hazelre…et Gate"
+   },
+   "diff": {
+    "a": "Garden Gate",
+    "b": "Market Gate"
+   },
+   "core": {
+    "a": "Garden Gate",
+    "b": "Market Gate"
+   },
+   "once": {
+    "a": "Hazelreach Gate",
+    "b": "Hazelreach Market Gate"
+   }
+  }
+ },
+ {
+  "case": "p06",
+  "policy": "retry",
+  "trace": "b611e15031d84b97a9234c892a3b747c",
+  "answer": {
+   "a": "Hazelreach Market Gate",
+   "b": "Hazelreach Garden Gate"
+  },
+  "measured": {
+   "width_px": {
+    "a": 249.0,
+    "b": 252.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Hazelreach Gate",
+     "b": "Hazelreach Market Gate"
+    },
+    "raw": "{\"a\":\"Hazelreach Gate\",\"b\":\"Hazelreach Market Gate\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 17,
+     "prompt_tokens": 113,
+     "total_tokens": 130,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.4277
+   },
+   {
+    "answer": {
+     "a": "Hazelreach Market Gate",
+     "b": "Hazelreach Garden Gate"
+    },
+    "raw": "{\"a\":\"Hazelreach Market Gate\",\"b\":\"Hazelreach Garden Gate\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 18,
+     "prompt_tokens": 202,
+     "total_tokens": 220,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.5104
+   }
+  ],
+  "elapsed": 3.9398088338784873
+ },
+ {
+  "case": "p07",
+  "policy": "retry",
+  "trace": "0b3c002f1577406d8ee812d11e75ca31",
+  "answer": {
+   "a": "North Reedfen",
+   "b": "South Reedfen"
+  },
+  "measured": {
+   "width_px": {
+    "a": 149.0,
+    "b": 147.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.0006646658293902874
+ },
+ {
+  "case": "p07",
+  "policy": "route",
+  "trace": "ae25480baa454cce9f90bca32d5b1b70",
+  "answer": {
+   "a": "North Reedfen",
+   "b": "South Reedfen"
+  },
+  "measured": {
+   "width_px": {
+    "a": 149.0,
+    "b": 147.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.00037933397106826305,
+  "selected": "original",
+  "choices": {}
+ },
+ {
+  "case": "p08",
+  "policy": "route",
+  "trace": "9fadc80399dc4d34ac770179b91677ba",
+  "answer": {
+   "a": "Larchmere Park 3",
+   "b": "Larchmere Park 8"
+  },
+  "measured": {
+   "width_px": {
+    "a": 177.0,
+    "b": 178.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.0023032501339912415,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Larchmere Park…",
+    "b": "Larchmere Park…"
+   },
+   "edges": {
+    "a": "Larchmer…Exit 3",
+    "b": "Larchmer…Exit 8"
+   },
+   "abbrev": {
+    "a": "Larchmer…Exit 3",
+    "b": "Larchmer…Exit 8"
+   },
+   "diff": {
+    "a": "Larchmere Park 3",
+    "b": "Larchmere Park 8"
+   },
+   "core": {
+    "a": "Larchmere Park 3",
+    "b": "Larchmere Park 8"
+   }
+  }
+ },
+ {
+  "case": "p08",
+  "policy": "retry",
+  "trace": "ffce5f60445b4a059708292dd1f13b76",
+  "answer": {
+   "a": "Larchmere Park Exit 3",
+   "b": "Larchmere Park Exit 8"
+  },
+  "measured": {
+   "width_px": {
+    "a": 221.0,
+    "b": 222.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Larchmere Park Exit 3",
+     "b": "Larchmere Park Exit 8"
+    },
+    "raw": "{\"a\": \"Larchmere Park Exit 3\", \"b\": \"Larchmere Park Exit 8\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 25,
+     "prompt_tokens": 117,
+     "total_tokens": 142,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.881
+   },
+   {
+    "answer": {
+     "a": "Larchmere Park Exit 3",
+     "b": "Larchmere Park Exit 8"
+    },
+    "raw": "{\"a\": \"Larchmere Park Exit 3\", \"b\": \"Larchmere Park Exit 8\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 25,
+     "prompt_tokens": 214,
+     "total_tokens": 239,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.0467
+   }
+  ],
+  "elapsed": 3.929788874927908
+ },
+ {
+  "case": "p09",
+  "policy": "retry",
+  "trace": "3b873b3955d74b8c98da49160b93f5d2",
+  "answer": {
+   "a": "Cloverwharf Metropolitan Rail Terminus",
+   "b": "Cloverwharf Metropolitan Rail Terminus"
+  },
+  "measured": {
+   "width_px": {
+    "a": 403.0,
+    "b": 403.0
+   },
+   "same": true,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": " Cloverwharf Metropolitan Rail Terminus",
+     "b": " Cloverwharf Metropolitan Rail Terminus"
+    },
+    "raw": "{\"a\":\" Cloverwharf Metropolitan Rail Terminus\", \"b\":\" Cloverwharf Metropolitan Rail Terminus\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 23,
+     "prompt_tokens": 123,
+     "total_tokens": 146,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.7509
+   },
+   {
+    "answer": {
+     "a": "Cloverwharf Metropolitan Rail Terminus",
+     "b": "Cloverwharf Metropolitan Rail Terminus"
+    },
+    "raw": "{\"a\": \"Cloverwharf Metropolitan Rail Terminus\", \"b\": \"Cloverwharf Metropolitan Rail Terminus\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 27,
+     "prompt_tokens": 218,
+     "total_tokens": 245,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.9806
+   }
+  ],
+  "elapsed": 3.7338360000867397
+ },
+ {
+  "case": "p09",
+  "policy": "route",
+  "trace": "b2e166916e624d369184da8ec9866bb2",
+  "answer": {
+   "a": "Rail Arrivals",
+   "b": "Rail Departures"
+  },
+  "measured": {
+   "width_px": {
+    "a": 120.0,
+    "b": 157.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": " Cloverwharf Metropolitan Rail Terminus",
+     "b": " Cloverwharf Metropolitan Rail Terminus"
+    },
+    "raw": "{\"a\":\" Cloverwharf Metropolitan Rail Terminus\", \"b\":\" Cloverwharf Metropolitan Rail Terminus\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 23,
+     "prompt_tokens": 123,
+     "total_tokens": 146,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.3234
+   }
+  ],
+  "elapsed": 1.3399497088976204,
+  "selected": "diff",
+  "choices": {
+   "lead": {
+    "a": "Cloverwharf Me…",
+    "b": "Cloverwharf Me…"
+   },
+   "edges": {
+    "a": "Cloverwh…rrivals",
+    "b": "Cloverw…artures"
+   },
+   "abbrev": {
+    "a": "Cloverwh…rrivals",
+    "b": "Cloverw…artures"
+   },
+   "diff": {
+    "a": "Rail Arrivals",
+    "b": "Rail Departures"
+   },
+   "core": {
+    "a": "Terminus Arrivals",
+    "b": "Rail Departures"
+   },
+   "once": {
+    "a": " Cloverwharf Metropolitan Rail Terminus",
+    "b": " Cloverwharf Metropolitan Rail Terminus"
+   }
+  }
+ },
+ {
+  "case": "p10",
+  "policy": "route",
+  "trace": "8ec77d07b27b4b879b904f9f797f8bf5",
+  "answer": {
+   "a": "Inbound Line",
+   "b": "Outbound Line"
+  },
+  "measured": {
+   "width_px": {
+    "a": 128.0,
+    "b": 148.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Inbound Briarwick Line",
+     "b": "Outbound Briarwick Line"
+    },
+    "raw": "{\"a\": \"Inbound Briarwick Line\", \"b\": \"Outbound Briarwick Line\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 23,
+     "prompt_tokens": 115,
+     "total_tokens": 138,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.2272
+   }
+  ],
+  "elapsed": 1.232837500050664,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Inbound Briarwi…",
+    "b": "Outbound Briar…"
+   },
+   "edges": {
+    "a": "Inbound…ick Line",
+    "b": "Outboun…ck Line"
+   },
+   "abbrev": {
+    "a": "Inbound…ick Line",
+    "b": "Outboun…ck Line"
+   },
+   "diff": {
+    "a": "Inbound Line",
+    "b": "Outbound Line"
+   },
+   "core": {
+    "a": "Inbound Line",
+    "b": "Outbound Line"
+   },
+   "once": {
+    "a": "Inbound Briarwick Line",
+    "b": "Outbound Briarwick Line"
+   }
+  }
+ },
+ {
+  "case": "p10",
+  "policy": "retry",
+  "trace": "549a507f917440988473bce2878dc8e9",
+  "answer": {
+   "a": "Inbound Briarwick Line",
+   "b": "Outbound Briarwick Line"
+  },
+  "measured": {
+   "width_px": {
+    "a": 227.0,
+    "b": 247.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Inbound Briarwick Line",
+     "b": "Outbound Briarwick Line"
+    },
+    "raw": "{\"a\": \"Inbound Briarwick Line\", \"b\": \"Outbound Briarwick Line\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 23,
+     "prompt_tokens": 115,
+     "total_tokens": 138,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.296
+   },
+   {
+    "answer": {
+     "a": "Inbound Briarwick Line",
+     "b": "Outbound Briarwick Line"
+    },
+    "raw": "{\"a\": \"Inbound Briarwick Line\", \"b\": \"Outbound Briarwick Line\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 23,
+     "prompt_tokens": 210,
+     "total_tokens": 233,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.958
+   }
+  ],
+  "elapsed": 3.255447292001918
+ },
+ {
+  "case": "p11",
+  "policy": "retry",
+  "trace": "8cd08a235e0f40eab9ec56f94e608b7f",
+  "answer": {
+   "a": "Mewfen Red Line",
+   "b": "Mewfen Blue Line"
+  },
+  "measured": {
+   "width_px": {
+    "a": 172.0,
+    "b": 177.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.0005259169265627861
+ },
+ {
+  "case": "p11",
+  "policy": "route",
+  "trace": "ef66ae5cc55d4da1afa18ea65ded789b",
+  "answer": {
+   "a": "Mewfen Red Line",
+   "b": "Mewfen Blue Line"
+  },
+  "measured": {
+   "width_px": {
+    "a": 172.0,
+    "b": 177.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.00032304180786013603,
+  "selected": "original",
+  "choices": {}
+ },
+ {
+  "case": "p12",
+  "policy": "route",
+  "trace": "f77cf8b3bc6143878de3cab33319e783",
+  "answer": {
+   "a": "Pinehatch Outer",
+   "b": "Pinehatch Inner"
+  },
+  "measured": {
+   "width_px": {
+    "a": 164.0,
+    "b": 156.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.00260733300819993,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Pinehatch Outer…",
+    "b": "Pinehatch Inner…"
+   },
+   "edges": {
+    "a": "Pinehat…latform",
+    "b": "Pinehat…latform"
+   },
+   "abbrev": {
+    "a": "Pinehat…latform",
+    "b": "Pinehat…latform"
+   },
+   "diff": {
+    "a": "Pinehatch Outer",
+    "b": "Pinehatch Inner"
+   },
+   "core": {
+    "a": "Pinehatch Outer",
+    "b": "Pinehatch Inner"
+   }
+  }
+ },
+ {
+  "case": "p12",
+  "policy": "retry",
+  "trace": "8a0f37f3195a44a5b953ecf6c50c1ca0",
+  "answer": {
+   "a": "外平台",
+   "b": "内平台"
+  },
+  "measured": {
+   "width_px": {
+    "a": 66.0,
+    "b": 66.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "外平台",
+     "b": "内平台"
+    },
+    "raw": "{\"a\": \"外平台\", \"b\": \"内平台\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 15,
+     "prompt_tokens": 115,
+     "total_tokens": 130,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 0.9701
+   }
+  ],
+  "elapsed": 0.9746882079634815
+ },
+ {
+  "case": "p13",
+  "policy": "retry",
+  "trace": "e88cd47952cc4787a6fdd6d679430a28",
+  "answer": {
+   "a": "Frostmarsh University South Campus Interchange",
+   "b": "Frostmarsh University North Campus Interchange"
+  },
+  "measured": {
+   "width_px": {
+    "a": 496.0,
+    "b": 498.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Frostmarsh University South Campus Interchange",
+     "b": "Frostmarsh University North Campus Interchange"
+    },
+    "raw": "{\"a\":\"Frostmarsh University South Campus Interchange\",\"b\":\"Frostmarsh University North Campus Interchange\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 24,
+     "prompt_tokens": 119,
+     "total_tokens": 143,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.5806
+   },
+   {
+    "answer": {
+     "a": "Frostmarsh University South Campus Interchange",
+     "b": "Frostmarsh University North Campus Interchange"
+    },
+    "raw": "{\"a\":\"Frostmarsh University South Campus Interchange\",\"b\":\"Frostmarsh University North Campus Interchange\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 24,
+     "prompt_tokens": 215,
+     "total_tokens": 239,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.9175
+   }
+  ],
+  "elapsed": 3.500224082963541
+ },
+ {
+  "case": "p13",
+  "policy": "route",
+  "trace": "3f41cabeb13b463c91e292a7da9cd331",
+  "answer": {
+   "a": "Frostmarsh South",
+   "b": "Frostmarsh N"
+  },
+  "measured": {
+   "width_px": {
+    "a": 179.0,
+    "b": 138.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.016881000017747283,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Frostmarsh Uni…",
+    "b": "Frostmarsh Uni…"
+   },
+   "edges": {
+    "a": "Frostma…change",
+    "b": "Frostma…change"
+   },
+   "abbrev": {
+    "a": "Frostma…change",
+    "b": "Frostma…change"
+   },
+   "diff": {
+    "a": "Frostmarsh South",
+    "b": "Frostmarsh N"
+   },
+   "core": {
+    "a": "Frostmarsh South",
+    "b": "Frostmarsh N"
+   }
+  }
+ },
+ {
+  "case": "p14",
+  "policy": "route",
+  "trace": "79e745a1788149b2a80f9f23907aa409",
+  "answer": {
+   "a": "Ivyshoal Express",
+   "b": "Ivyshoal Local"
+  },
+  "measured": {
+   "width_px": {
+    "a": 168.0,
+    "b": 143.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.00296691688708961,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Ivyshoal Ferry E…",
+    "b": "Ivyshoal Ferry L…"
+   },
+   "edges": {
+    "a": "Ivyshoal…Express",
+    "b": "Ivyshoal…ry Local"
+   },
+   "abbrev": {
+    "a": "Ivyshoal…rry Exp",
+    "b": "Ivyshoal…ry Local"
+   },
+   "diff": {
+    "a": "Ivyshoal Express",
+    "b": "Ivyshoal Local"
+   },
+   "core": {
+    "a": "Ivyshoal Express",
+    "b": "Ivyshoal Local"
+   }
+  }
+ },
+ {
+  "case": "p14",
+  "policy": "retry",
+  "trace": "343669536a14431e90cd1814915c8a6d",
+  "answer": {
+   "a": "Ivyshoal Ferry Express",
+   "b": "Ivyshoal Ferry Local"
+  },
+  "measured": {
+   "width_px": {
+    "a": 227.0,
+    "b": 202.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Ivyshoal Ferry Express",
+     "b": "Ivyshoal Ferry Local"
+    },
+    "raw": "{\"a\":\"Ivyshoal Ferry Express\",\"b\":\"Ivyshoal Ferry Local\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 22,
+     "prompt_tokens": 117,
+     "total_tokens": 139,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.1947
+   },
+   {
+    "answer": {
+     "a": "Ivyshoal Ferry Express",
+     "b": "Ivyshoal Ferry Local"
+    },
+    "raw": "{\"a\":\"Ivyshoal Ferry Express\",\"b\":\"Ivyshoal Ferry Local\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 22,
+     "prompt_tokens": 211,
+     "total_tokens": 233,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.2724
+   }
+  ],
+  "elapsed": 4.468510208884254
+ },
+ {
+  "case": "p15",
+  "policy": "retry",
+  "trace": "f740ffef02cf4399a0f1a0d7475ddbc7",
+  "answer": {
+   "a": "上马洛夫城际客运站",
+   "b": "下马洛夫城际客运站"
+  },
+  "measured": {
+   "width_px": {
+    "a": 198.0,
+    "b": 198.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "上马洛夫城际客运站入口",
+     "b": "下马洛夫城际客运站入口"
+    },
+    "raw": "{\"a\":\"上马洛夫城际客运站入口\", \"b\":\"下马洛夫城际客运站入口\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 25,
+     "prompt_tokens": 119,
+     "total_tokens": 144,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.4196
+   },
+   {
+    "answer": {
+     "a": "上马洛夫城际客运站",
+     "b": "下马洛夫城际客运站"
+    },
+    "raw": "{\"a\": \"上马洛夫城际客运站\", \"b\": \"下马洛夫城际客运站\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 25,
+     "prompt_tokens": 216,
+     "total_tokens": 241,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.4871
+   }
+  ],
+  "elapsed": 4.913706500083208
+ },
+ {
+  "case": "p15",
+  "policy": "route",
+  "trace": "d945a06ea6294b91906316a79938a31c",
+  "answer": {
+   "a": "Upper Regional",
+   "b": "Lower Regional"
+  },
+  "measured": {
+   "width_px": {
+    "a": 153.0,
+    "b": 155.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.03701941599138081,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Upper Mallowfo…",
+    "b": "Lower Mallowfo…"
+   },
+   "edges": {
+    "a": "Upper M…ntrance",
+    "b": "Lower M…trance"
+   },
+   "abbrev": {
+    "a": "Upper M…ntrance",
+    "b": "Lower M…trance"
+   },
+   "diff": {
+    "a": "Upper Regional",
+    "b": "Lower Regional"
+   },
+   "core": {
+    "a": "Upper Regional",
+    "b": "Lower Regional"
+   }
+  }
+ },
+ {
+  "case": "p16",
+  "policy": "route",
+  "trace": "6a42711ee65d499986eb9eaaa14b7dcc",
+  "answer": {
+   "a": "Mistdock East",
+   "b": "Mistdock West"
+  },
+  "measured": {
+   "width_px": {
+    "a": 142.0,
+    "b": 149.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.000614207936450839,
+  "selected": "original",
+  "choices": {}
+ },
+ {
+  "case": "p16",
+  "policy": "retry",
+  "trace": "6d16b911c9b94173afb654575338eef1",
+  "answer": {
+   "a": "Mistdock East",
+   "b": "Mistdock West"
+  },
+  "measured": {
+   "width_px": {
+    "a": 142.0,
+    "b": 149.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.0005009160377085209
+ },
+ {
+  "case": "p17",
+  "policy": "retry",
+  "trace": "7ad0d43a79854b7e8085127f43332d72",
+  "answer": {
+   "a": "202.0",
+   "b": "202.0"
+  },
+  "measured": {
+   "width_px": {
+    "a": 62.0,
+    "b": 62.0
+   },
+   "same": true,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "银 Pebblehaven Line",
+     "b": "金 Pebblehaven Line"
+    },
+    "raw": "{\"a\": \"银 Pebblehaven Line\", \"b\": \"金 Pebblehaven Line\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 21,
+     "prompt_tokens": 113,
+     "total_tokens": 134,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.2485
+   },
+   {
+    "answer": {
+     "a": "202.0",
+     "b": "202.0"
+    },
+    "raw": "{\"a\": \"202.0\", \"b\": \"202.0\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 21,
+     "prompt_tokens": 206,
+     "total_tokens": 227,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.965
+   }
+  ],
+  "elapsed": 5.2162857498042285
+ },
+ {
+  "case": "p17",
+  "policy": "route",
+  "trace": "7a068b2843c04682a321605370e50a36",
+  "answer": {
+   "a": "Silver Line",
+   "b": "Gold Line"
+  },
+  "measured": {
+   "width_px": {
+    "a": 101.0,
+    "b": 95.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "银 Pebblehaven Line",
+     "b": "金 Pebblehaven Line"
+    },
+    "raw": "{\"a\": \"银 Pebblehaven Line\", \"b\": \"金 Pebblehaven Line\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 21,
+     "prompt_tokens": 113,
+     "total_tokens": 134,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.5835
+   }
+  ],
+  "elapsed": 1.591364499880001,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Silver Pebbleha…",
+    "b": "Gold Pebblehav…"
+   },
+   "edges": {
+    "a": "Silver P…ven Line",
+    "b": "Gold Peb…en Line"
+   },
+   "abbrev": {
+    "a": "Silver P…ven Line",
+    "b": "Gold Peb…en Line"
+   },
+   "diff": {
+    "a": "Silver Line",
+    "b": "Gold Line"
+   },
+   "core": {
+    "a": "Silver Line",
+    "b": "Gold Line"
+   },
+   "once": {
+    "a": "银 Pebblehaven Line",
+    "b": "金 Pebblehaven Line"
+   }
+  }
+ },
+ {
+  "case": "p18",
+  "policy": "route",
+  "trace": "c2f5625fe1aa45719dd0247c09f9fa79",
+  "answer": {
+   "a": "Thornquay Canal",
+   "b": "Thornquay Plaza"
+  },
+  "measured": {
+   "width_px": {
+    "a": 173.0,
+    "b": 171.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.004695084178820252,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Thornquay Can…",
+    "b": "Thornquay Plaz…"
+   },
+   "edges": {
+    "a": "Thornqua…al Exit",
+    "b": "Thornqu…za Exit"
+   },
+   "abbrev": {
+    "a": "Thornqua…al Exit",
+    "b": "Thornqu…za Exit"
+   },
+   "diff": {
+    "a": "Thornquay Canal",
+    "b": "Thornquay Plaza"
+   },
+   "core": {
+    "a": "Thornquay Canal",
+    "b": "Thornquay Plaza"
+   }
+  }
+ },
+ {
+  "case": "p18",
+  "policy": "retry",
+  "trace": "38f57c9a91374ecc8a63a6847e7a29f3",
+  "answer": {
+   "a": " Thornquay Canal Exit",
+   "b": " Thornquay Plaza Exit"
+  },
+  "measured": {
+   "width_px": {
+    "a": 221.0,
+    "b": 219.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": " Thornquay Canal Exit",
+     "b": " Thornquay Plaza Exit"
+    },
+    "raw": "{\"a\":\" Thornquay Canal Exit\", \"b\":\" Thornquay Plaza Exit\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 19,
+     "prompt_tokens": 115,
+     "total_tokens": 134,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 1.9384
+   },
+   {
+    "answer": {
+     "a": " Thornquay Canal Exit",
+     "b": " Thornquay Plaza Exit"
+    },
+    "raw": "{\"a\":\" Thornquay Canal Exit\", \"b\":\" Thornquay Plaza Exit\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 19,
+     "prompt_tokens": 206,
+     "total_tokens": 225,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.0447
+   }
+  ],
+  "elapsed": 3.9868229581043124
+ },
+ {
+  "case": "p19",
+  "policy": "retry",
+  "trace": "391f363f964d4809912dd310c9824c67",
+  "answer": {
+   "a": "东瑞沃普站",
+   "b": "西瑞沃普站"
+  },
+  "measured": {
+   "width_px": {
+    "a": 110.0,
+    "b": 110.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "东瑞沃普站",
+     "b": "西瑞沃普站"
+    },
+    "raw": "{\"a\": \"东瑞沃普站\", \"b\": \"西瑞沃普站\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 21,
+     "prompt_tokens": 113,
+     "total_tokens": 134,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.0228
+   }
+  ],
+  "elapsed": 2.027966083958745
+ },
+ {
+  "case": "p19",
+  "policy": "route",
+  "trace": "5ea745af13754d1baf5b95fae6b82cd3",
+  "answer": {
+   "a": "E Rushgrove Stn",
+   "b": "W Rushgrove Stn"
+  },
+  "measured": {
+   "width_px": {
+    "a": 162.0,
+    "b": 170.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.006217374932020903,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "East Rushgrove…",
+    "b": "West Rushgrove…"
+   },
+   "edges": {
+    "a": "East Rus…Station",
+    "b": "West Ru…Station"
+   },
+   "abbrev": {
+    "a": "E Rushgrove Stn",
+    "b": "W Rushgrove Stn"
+   },
+   "diff": {
+    "a": "E Rushgrove Stn",
+    "b": "W Rushgrove Stn"
+   },
+   "core": {
+    "a": "E Rushgrove Stn",
+    "b": "W Rushgrove Stn"
+   }
+  }
+ },
+ {
+  "case": "p20",
+  "policy": "route",
+  "trace": "384f02543a9e430fbddd2ae64e9a63a3",
+  "answer": {
+   "a": "Fernspire Intl T 1",
+   "b": "Fernspire Intl T 3"
+  },
+  "measured": {
+   "width_px": {
+    "a": 164.0,
+    "b": 167.0
+   },
+   "same": false,
+   "ok": true
+  },
+  "calls": [],
+  "elapsed": 0.011914582923054695,
+  "selected": "core",
+  "choices": {
+   "lead": {
+    "a": "Fernspire Intern…",
+    "b": "Fernspire Intern…"
+   },
+   "edges": {
+    "a": "Fernspir…rminal 1",
+    "b": "Fernspir…rminal 3"
+   },
+   "abbrev": {
+    "a": "Fernspir…Arpt T 1",
+    "b": "Fernspir…rpt T 3"
+   },
+   "diff": {
+    "a": "Fernspire Intl T 1",
+    "b": "Fernspire Intl T 3"
+   },
+   "core": {
+    "a": "Fernspire Intl T 1",
+    "b": "Fernspire Intl T 3"
+   }
+  }
+ },
+ {
+  "case": "p20",
+  "policy": "retry",
+  "trace": "a37d58984b63438f82740a41a9e8809c",
+  "answer": {
+   "a": "Fernspire International Airport Terminal 1",
+   "b": "Fernspire International Airport Terminal 3"
+  },
+  "measured": {
+   "width_px": {
+    "a": 415.0,
+    "b": 418.0
+   },
+   "same": false,
+   "ok": false
+  },
+  "calls": [
+   {
+    "answer": {
+     "a": "Fernspire International Airport Terminal 1",
+     "b": "Fernspire International Airport Terminal 3"
+    },
+    "raw": "{\"a\":\"Fernspire International Airport Terminal 1\", \"b\":\"Fernspire International Airport Terminal 3\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 27,
+     "prompt_tokens": 121,
+     "total_tokens": 148,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 2.0318
+   },
+   {
+    "answer": {
+     "a": "Fernspire International Airport Terminal 1",
+     "b": "Fernspire International Airport Terminal 3"
+    },
+    "raw": "{\"a\": \"Fernspire International Airport Terminal 1\", \"b\": \"Fernspire International Airport Terminal 3\"}",
+    "finish": "stop",
+    "tokens": {
+     "completion_tokens": 29,
+     "prompt_tokens": 220,
+     "total_tokens": 249,
+     "prompt_tokens_details": {
+      "cached_tokens": 0
+     }
+    },
+    "sec": 3.2908
+   }
+  ],
+  "elapsed": 5.3246778750326484
+ }
+]

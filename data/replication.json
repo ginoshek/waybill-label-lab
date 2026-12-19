@@ -1,0 +1,3694 @@
+{
+  "started": "2026-12-19T18:57:55.690793+00:00",
+  "runs": [
+    {
+      "case": "p01",
+      "policy": "retry",
+      "trace": "f828d0574d004580afff6bd8874c862c",
+      "answer": {
+        "a": "Elmpond Gate 2",
+        "b": "Elmpond Gate 4"
+      },
+      "measured": {
+        "width_px": {
+          "a": 162.0,
+          "b": 163.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.007526083150878549,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 7.038,
+          "values": {
+            "sign.case": "p01",
+            "sign.policy": "retry",
+            "sign.fits": true,
+            "sign.longer_px": 163
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.276,
+          "end_ms": 6.617,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 163
+          }
+        }
+      ]
+    },
+    {
+      "case": "p01",
+      "policy": "route",
+      "trace": "83547dcab26b402ea478e7016cbb443e",
+      "answer": {
+        "a": "Elmpond Gate 2",
+        "b": "Elmpond Gate 4"
+      },
+      "measured": {
+        "width_px": {
+          "a": 162.0,
+          "b": 163.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.0006418749690055847,
+      "selected": "original",
+      "choices": {},
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 0.467,
+          "values": {
+            "sign.case": "p01",
+            "sign.policy": "route",
+            "sign.selection": "original",
+            "sign.fits": true,
+            "sign.longer_px": 163
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.096,
+          "end_ms": 0.371,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 163
+          }
+        }
+      ]
+    },
+    {
+      "case": "p02",
+      "policy": "route",
+      "trace": "341d906baabd4cb1ab918a46061c304b",
+      "answer": {
+        "a": "E Juniperhollow",
+        "b": "W Juniperhollow"
+      },
+      "measured": {
+        "width_px": {
+          "a": 157.0,
+          "b": 165.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.008726916974410415,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "East Juniperholl…",
+          "b": "West Juniperhol…"
+        },
+        "edges": {
+          "a": "East Jun…low Pier",
+          "b": "West Ju…ow Pier"
+        },
+        "abbrev": {
+          "a": "E Junipe…low Pier",
+          "b": "W Junip…ow Pier"
+        },
+        "diff": {
+          "a": "E Juniperhollow",
+          "b": "W Juniperhollow"
+        },
+        "core": {
+          "a": "E Juniperhollow",
+          "b": "W Juniperhollow"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 8.625,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 165
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.062,
+          "end_ms": 0.338,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 240
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.415,
+          "end_ms": 8.136,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 8.299,
+          "end_ms": 8.447,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 8.539,
+          "end_ms": 8.56,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 165
+          }
+        }
+      ]
+    },
+    {
+      "case": "p02",
+      "policy": "retry",
+      "trace": "82c6a305a8ff4e5684c552659e8ab0d7",
+      "answer": {
+        "a": "186.0",
+        "b": "186.0"
+      },
+      "measured": {
+        "width_px": {
+          "a": 56.0,
+          "b": 56.0
+        },
+        "same": true,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "东 juniperhollow 堵",
+            "b": "西 juniperhollow 堵"
+          },
+          "raw": "{\"a\": \"东 juniperhollow 堵\", \"b\": \"西 juniperhollow 堵\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 27,
+            "prompt_tokens": 115,
+            "total_tokens": 142,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.1819
+        },
+        {
+          "answer": {
+            "a": "186.0",
+            "b": "186.0"
+          },
+          "raw": "{\"a\": \"186.0\", \"b\": \"186.0\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 21,
+            "prompt_tokens": 214,
+            "total_tokens": 235,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.4305
+        }
+      ],
+      "elapsed": 3.6150897920597345,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 3614.937,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 56
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.068,
+          "end_ms": 0.302,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 240
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.385,
+          "end_ms": 1182.373,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 115,
+            "gen_ai.usage.output_tokens": 27,
+            "gen_ai.usage.total_tokens": 142
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1182.566,
+          "end_ms": 1183.502,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 186
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1183.645,
+          "end_ms": 3614.312,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 214,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 235
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3614.643,
+          "end_ms": 3614.837,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 56
+          }
+        }
+      ]
+    },
+    {
+      "case": "p03",
+      "policy": "retry",
+      "trace": "0077ef7dab034c969d5923dd529bccab",
+      "answer": {
+        "a": "云雾湖公园南入口",
+        "b": "云雾湖公园北入口"
+      },
+      "measured": {
+        "width_px": {
+          "a": 176.0,
+          "b": 176.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "云雾湖公园南入口",
+            "b": "云雾湖公园北入口"
+          },
+          "raw": "{\"a\": \"云雾湖公园南入口\", \"b\": \"云雾湖公园北入口\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 23,
+            "prompt_tokens": 119,
+            "total_tokens": 142,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.5374
+        }
+      ],
+      "elapsed": 1.5500032498966902,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 1549.796,
+          "values": {
+            "sign.case": "p03",
+            "sign.policy": "retry",
+            "sign.fits": true,
+            "sign.longer_px": 176
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.095,
+          "end_ms": 0.664,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 492
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.793,
+          "end_ms": 1538.271,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 119,
+            "gen_ai.usage.output_tokens": 23,
+            "gen_ai.usage.total_tokens": 142
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1538.524,
+          "end_ms": 1549.574,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 176
+          }
+        }
+      ]
+    },
+    {
+      "case": "p03",
+      "policy": "route",
+      "trace": "485ac6966e2948b5892db17d5498ed18",
+      "answer": {
+        "a": "Cloudmoss North",
+        "b": "Cloudmoss S Stop"
+      },
+      "measured": {
+        "width_px": {
+          "a": 174.0,
+          "b": 177.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.024609958985820413,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Cloudmoss Rive…",
+          "b": "Cloudmoss Rive…"
+        },
+        "edges": {
+          "a": "Cloudmo…le Stop",
+          "b": "Cloudmo…le Stop"
+        },
+        "abbrev": {
+          "a": "Cloudmo…le Stop",
+          "b": "Cloudmo…le Stop"
+        },
+        "diff": {
+          "a": "Cloudmoss North",
+          "b": "Cloudmoss S Stop"
+        },
+        "core": {
+          "a": "Cloudmoss North",
+          "b": "Cloudmoss S Stop"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 24.367,
+          "values": {
+            "sign.case": "p03",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 177
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.15,
+          "end_ms": 0.965,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 492
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 1.161,
+          "end_ms": 23.379,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 23.627,
+          "end_ms": 23.846,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 24.211,
+          "end_ms": 24.257,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 177
+          }
+        }
+      ]
+    },
+    {
+      "case": "p04",
+      "policy": "route",
+      "trace": "595cbfb05ed64d929258646189b9ec84",
+      "answer": {
+        "a": "Birchpool Upper",
+        "b": "Birchpool Lower"
+      },
+      "measured": {
+        "width_px": {
+          "a": 162.0,
+          "b": 164.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.006126458989456296,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Birchpool Statio…",
+          "b": "Birchpool Statio…"
+        },
+        "edges": {
+          "a": "Birchpo…n Upper",
+          "b": "Birchpo…n Lower"
+        },
+        "abbrev": {
+          "a": "Birchpo…n Upper",
+          "b": "Birchpo…n Lower"
+        },
+        "diff": {
+          "a": "Birchpool Upper",
+          "b": "Birchpool Lower"
+        },
+        "core": {
+          "a": "Birchpool Upper",
+          "b": "Birchpool Lower"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 5.904,
+          "values": {
+            "sign.case": "p04",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 164
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.122,
+          "end_ms": 0.591,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 241
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.899,
+          "end_ms": 5.225,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 5.43,
+          "end_ms": 5.576,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 5.76,
+          "end_ms": 5.802,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 164
+          }
+        }
+      ]
+    },
+    {
+      "case": "p04",
+      "policy": "retry",
+      "trace": "4c35fdd5bd4448b0ad96865c6e13a8bf",
+      "answer": {
+        "a": "Birchpool Station Upper",
+        "b": "Birchpool Station Lower"
+      },
+      "measured": {
+        "width_px": {
+          "a": 239.0,
+          "b": 241.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Birchpool Station Upper",
+            "b": "Birchpool Station Lower"
+          },
+          "raw": "{\"a\":\"Birchpool Station Upper\", \"b\":\"Birchpool Station Lower\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 21,
+            "prompt_tokens": 115,
+            "total_tokens": 136,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.9853
+        },
+        {
+          "answer": {
+            "a": "Birchpool Station Upper",
+            "b": "Birchpool Station Lower"
+          },
+          "raw": "{\"a\":\"Birchpool Station Upper\", \"b\":\"Birchpool Station Lower\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 21,
+            "prompt_tokens": 208,
+            "total_tokens": 229,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.8974
+        }
+      ],
+      "elapsed": 3.884650917025283,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 3884.482,
+          "values": {
+            "sign.case": "p04",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 241
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.094,
+          "end_ms": 0.377,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 241
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.553,
+          "end_ms": 1985.996,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 115,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 136
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1986.244,
+          "end_ms": 1986.334,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 241
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1986.55,
+          "end_ms": 3884.05,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 208,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 229
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3884.304,
+          "end_ms": 3884.355,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 241
+          }
+        }
+      ]
+    },
+    {
+      "case": "p05",
+      "policy": "retry",
+      "trace": "2194941765d24286814f1f159ef3ff70",
+      "answer": {
+        "a": "West Willowquay Waterfront Exhibition Centre",
+        "b": "East Willowquay Waterfront Exhibition Centre"
+      },
+      "measured": {
+        "width_px": {
+          "a": 473.0,
+          "b": 466.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "West Willowquay Waterfront Exhibition Centre",
+            "b": "East Willowquay Waterfront Exhibition Centre"
+          },
+          "raw": "{\"a\":\"West Willowquay Waterfront Exhibition Centre\",\"b\":\"East Willowquay Waterfront Exhibition Centre\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 24,
+            "prompt_tokens": 119,
+            "total_tokens": 143,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.336
+        },
+        {
+          "answer": {
+            "a": "West Willowquay Waterfront Exhibition Centre",
+            "b": "East Willowquay Waterfront Exhibition Centre"
+          },
+          "raw": "{\"a\": \"West Willowquay Waterfront Exhibition Centre\", \"b\": \"East Willowquay Waterfront Exhibition Centre\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 27,
+            "prompt_tokens": 215,
+            "total_tokens": 242,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.2166
+        }
+      ],
+      "elapsed": 4.555045583052561,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 4554.785,
+          "values": {
+            "sign.case": "p05",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 473
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.135,
+          "end_ms": 0.819,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 473
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.978,
+          "end_ms": 2337.108,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 119,
+            "gen_ai.usage.output_tokens": 24,
+            "gen_ai.usage.total_tokens": 143
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 2337.27,
+          "end_ms": 2337.352,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 473
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 2337.586,
+          "end_ms": 4554.275,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 215,
+            "gen_ai.usage.output_tokens": 27,
+            "gen_ai.usage.total_tokens": 242
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 4554.663,
+          "end_ms": 4554.718,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 473
+          }
+        }
+      ]
+    },
+    {
+      "case": "p05",
+      "policy": "route",
+      "trace": "d8c64027f2764e5e91c1753da2308305",
+      "answer": {
+        "a": "West Willowquay",
+        "b": "East Willowquay"
+      },
+      "measured": {
+        "width_px": {
+          "a": 174.0,
+          "b": 167.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.015517374966293573,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "West Willowqua…",
+          "b": "East Willowqua…"
+        },
+        "edges": {
+          "a": "West Wil…Centre",
+          "b": "East Wil…Centre"
+        },
+        "abbrev": {
+          "a": "W Willow…Centre",
+          "b": "E Willow…Centre"
+        },
+        "diff": {
+          "a": "West Willowquay",
+          "b": "East Willowquay"
+        },
+        "core": {
+          "a": "West Willowquay",
+          "b": "East Willowquay"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 15.262,
+          "values": {
+            "sign.case": "p05",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 174
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.21,
+          "end_ms": 0.582,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 473
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.678,
+          "end_ms": 14.454,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 14.72,
+          "end_ms": 15.064,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 15.188,
+          "end_ms": 15.208,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 174
+          }
+        }
+      ]
+    },
+    {
+      "case": "p06",
+      "policy": "route",
+      "trace": "90d18dc88ff348839920d64aeb7fd3c1",
+      "answer": {
+        "a": "Garden Gate",
+        "b": "Market Gate"
+      },
+      "measured": {
+        "width_px": {
+          "a": 133.0,
+          "b": 130.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Hazelreach Gate",
+            "b": "Hazelreach Market Gate"
+          },
+          "raw": "{\"a\":\"Hazelreach Gate\",\"b\":\"Hazelreach Market Gate\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 17,
+            "prompt_tokens": 113,
+            "total_tokens": 130,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.4892
+        }
+      ],
+      "elapsed": 1.4975955421105027,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Hazelreach Gar…",
+          "b": "Hazelreach Mar…"
+        },
+        "edges": {
+          "a": "Hazelre…en Gate",
+          "b": "Hazelre…et Gate"
+        },
+        "abbrev": {
+          "a": "Hazelre…en Gate",
+          "b": "Hazelre…et Gate"
+        },
+        "diff": {
+          "a": "Garden Gate",
+          "b": "Market Gate"
+        },
+        "core": {
+          "a": "Garden Gate",
+          "b": "Market Gate"
+        },
+        "once": {
+          "a": "Hazelreach Gate",
+          "b": "Hazelreach Market Gate"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 1497.234,
+          "values": {
+            "sign.case": "p06",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 133
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.202,
+          "end_ms": 0.814,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 252
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 1.027,
+          "end_ms": 5.871,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 6.058,
+          "end_ms": 6.256,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 6.383,
+          "end_ms": 1495.692,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 113,
+            "gen_ai.usage.output_tokens": 17,
+            "gen_ai.usage.total_tokens": 130
+          }
+        },
+        {
+          "name": "execute_tool choose_pair",
+          "start_ms": 1496.087,
+          "end_ms": 1496.842,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1497.072,
+          "end_ms": 1497.117,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 133
+          }
+        }
+      ]
+    },
+    {
+      "case": "p06",
+      "policy": "retry",
+      "trace": "6257aa354f3f4a6eb286953459f7999f",
+      "answer": {
+        "a": "Hazelreach Market Gate",
+        "b": "Hazelreach Garden Gate"
+      },
+      "measured": {
+        "width_px": {
+          "a": 249.0,
+          "b": 252.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Hazelreach Gate",
+            "b": "Hazelreach Market Gate"
+          },
+          "raw": "{\"a\":\"Hazelreach Gate\",\"b\":\"Hazelreach Market Gate\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 17,
+            "prompt_tokens": 113,
+            "total_tokens": 130,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.2001
+        },
+        {
+          "answer": {
+            "a": "Hazelreach Market Gate",
+            "b": "Hazelreach Garden Gate"
+          },
+          "raw": "{\"a\":\"Hazelreach Market Gate\",\"b\":\"Hazelreach Garden Gate\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 18,
+            "prompt_tokens": 202,
+            "total_tokens": 220,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.2011
+        }
+      ],
+      "elapsed": 3.403034791816026,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 3402.908,
+          "values": {
+            "sign.case": "p06",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 252
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.065,
+          "end_ms": 0.294,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 252
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.391,
+          "end_ms": 1200.588,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 113,
+            "gen_ai.usage.output_tokens": 17,
+            "gen_ai.usage.total_tokens": 130
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1200.789,
+          "end_ms": 1200.997,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 249
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1201.12,
+          "end_ms": 3402.355,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 202,
+            "gen_ai.usage.output_tokens": 18,
+            "gen_ai.usage.total_tokens": 220
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3402.701,
+          "end_ms": 3402.766,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 252
+          }
+        }
+      ]
+    },
+    {
+      "case": "p07",
+      "policy": "retry",
+      "trace": "84c7d59ca33a447894dca1347c9d43a0",
+      "answer": {
+        "a": "North Reedfen",
+        "b": "South Reedfen"
+      },
+      "measured": {
+        "width_px": {
+          "a": 149.0,
+          "b": 147.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.0009248750284314156,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 0.707,
+          "values": {
+            "sign.case": "p07",
+            "sign.policy": "retry",
+            "sign.fits": true,
+            "sign.longer_px": 149
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.126,
+          "end_ms": 0.567,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 149
+          }
+        }
+      ]
+    },
+    {
+      "case": "p07",
+      "policy": "route",
+      "trace": "a66a5d1d72094958b61986eeb31e0976",
+      "answer": {
+        "a": "North Reedfen",
+        "b": "South Reedfen"
+      },
+      "measured": {
+        "width_px": {
+          "a": 149.0,
+          "b": 147.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.0013183329720050097,
+      "selected": "original",
+      "choices": {},
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 1.081,
+          "values": {
+            "sign.case": "p07",
+            "sign.policy": "route",
+            "sign.selection": "original",
+            "sign.fits": true,
+            "sign.longer_px": 149
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.14,
+          "end_ms": 0.897,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 149
+          }
+        }
+      ]
+    },
+    {
+      "case": "p08",
+      "policy": "route",
+      "trace": "1b52dbac35a943b284e4bb4effbc5c1a",
+      "answer": {
+        "a": "Larchmere Park 3",
+        "b": "Larchmere Park 8"
+      },
+      "measured": {
+        "width_px": {
+          "a": 177.0,
+          "b": 178.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.004281125031411648,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Larchmere Park…",
+          "b": "Larchmere Park…"
+        },
+        "edges": {
+          "a": "Larchmer…Exit 3",
+          "b": "Larchmer…Exit 8"
+        },
+        "abbrev": {
+          "a": "Larchmer…Exit 3",
+          "b": "Larchmer…Exit 8"
+        },
+        "diff": {
+          "a": "Larchmere Park 3",
+          "b": "Larchmere Park 8"
+        },
+        "core": {
+          "a": "Larchmere Park 3",
+          "b": "Larchmere Park 8"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 4.062,
+          "values": {
+            "sign.case": "p08",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 178
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.277,
+          "end_ms": 0.828,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 222
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.997,
+          "end_ms": 3.496,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 3.668,
+          "end_ms": 3.85,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3.957,
+          "end_ms": 3.984,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 178
+          }
+        }
+      ]
+    },
+    {
+      "case": "p08",
+      "policy": "retry",
+      "trace": "060c1519b53242bb869cff022dbc80ec",
+      "answer": {
+        "a": "Larchmere Park Exit 3",
+        "b": "Larchmere Park Exit 8"
+      },
+      "measured": {
+        "width_px": {
+          "a": 221.0,
+          "b": 222.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Larchmere Park Exit 3",
+            "b": "Larchmere Park Exit 8"
+          },
+          "raw": "{\"a\": \"Larchmere Park Exit 3\", \"b\": \"Larchmere Park Exit 8\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 25,
+            "prompt_tokens": 117,
+            "total_tokens": 142,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.6064
+        },
+        {
+          "answer": {
+            "a": "Larchmere Park Exit 3",
+            "b": "Larchmere Park Exit 8"
+          },
+          "raw": "{\"a\": \"Larchmere Park Exit 3\", \"b\": \"Larchmere Park Exit 8\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 25,
+            "prompt_tokens": 214,
+            "total_tokens": 239,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.5241
+        }
+      ],
+      "elapsed": 4.132734208134934,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 4132.504,
+          "values": {
+            "sign.case": "p08",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 222
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.2,
+          "end_ms": 0.702,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 222
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.889,
+          "end_ms": 1607.389,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 117,
+            "gen_ai.usage.output_tokens": 25,
+            "gen_ai.usage.total_tokens": 142
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1607.661,
+          "end_ms": 1607.718,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 222
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1607.871,
+          "end_ms": 4132.04,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 214,
+            "gen_ai.usage.output_tokens": 25,
+            "gen_ai.usage.total_tokens": 239
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 4132.342,
+          "end_ms": 4132.418,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 222
+          }
+        }
+      ]
+    },
+    {
+      "case": "p09",
+      "policy": "retry",
+      "trace": "75e3cdc3dfd3401882156d045a5da624",
+      "answer": {
+        "a": "Cloverwharf Metropolitan Rail Terminus",
+        "b": "Cloverwharf Metropolitan Rail Terminus"
+      },
+      "measured": {
+        "width_px": {
+          "a": 403.0,
+          "b": 403.0
+        },
+        "same": true,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": " Cloverwharf Metropolitan Rail Terminus",
+            "b": " Cloverwharf Metropolitan Rail Terminus"
+          },
+          "raw": "{\"a\":\" Cloverwharf Metropolitan Rail Terminus\", \"b\":\" Cloverwharf Metropolitan Rail Terminus\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 23,
+            "prompt_tokens": 123,
+            "total_tokens": 146,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.1723
+        },
+        {
+          "answer": {
+            "a": "Cloverwharf Metropolitan Rail Terminus",
+            "b": "Cloverwharf Metropolitan Rail Terminus"
+          },
+          "raw": "{\"a\": \"Cloverwharf Metropolitan Rail Terminus\", \"b\": \"Cloverwharf Metropolitan Rail Terminus\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 27,
+            "prompt_tokens": 218,
+            "total_tokens": 245,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.884
+        }
+      ],
+      "elapsed": 4.059200666146353,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 4058.967,
+          "values": {
+            "sign.case": "p09",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 403
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.1,
+          "end_ms": 0.718,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 523
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.83,
+          "end_ms": 1173.232,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 123,
+            "gen_ai.usage.output_tokens": 23,
+            "gen_ai.usage.total_tokens": 146
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1173.484,
+          "end_ms": 1174.029,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 407
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1174.262,
+          "end_ms": 4058.31,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 218,
+            "gen_ai.usage.output_tokens": 27,
+            "gen_ai.usage.total_tokens": 245
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 4058.506,
+          "end_ms": 4058.88,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 403
+          }
+        }
+      ]
+    },
+    {
+      "case": "p09",
+      "policy": "route",
+      "trace": "f5d415f324ea4c90acf096cd42d3a2bf",
+      "answer": {
+        "a": "Rail Arrivals",
+        "b": "Rail Departures"
+      },
+      "measured": {
+        "width_px": {
+          "a": 120.0,
+          "b": 157.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": " Cloverwharf Metropolitan Rail Terminus",
+            "b": " Cloverwharf Metropolitan Rail Terminus"
+          },
+          "raw": "{\"a\":\" Cloverwharf Metropolitan Rail Terminus\", \"b\":\" Cloverwharf Metropolitan Rail Terminus\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 23,
+            "prompt_tokens": 123,
+            "total_tokens": 146,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.6314
+        }
+      ],
+      "elapsed": 1.657818750012666,
+      "selected": "diff",
+      "choices": {
+        "lead": {
+          "a": "Cloverwharf Me…",
+          "b": "Cloverwharf Me…"
+        },
+        "edges": {
+          "a": "Cloverwh…rrivals",
+          "b": "Cloverw…artures"
+        },
+        "abbrev": {
+          "a": "Cloverwh…rrivals",
+          "b": "Cloverw…artures"
+        },
+        "diff": {
+          "a": "Rail Arrivals",
+          "b": "Rail Departures"
+        },
+        "core": {
+          "a": "Terminus Arrivals",
+          "b": "Rail Departures"
+        },
+        "once": {
+          "a": " Cloverwharf Metropolitan Rail Terminus",
+          "b": " Cloverwharf Metropolitan Rail Terminus"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 1657.678,
+          "values": {
+            "sign.case": "p09",
+            "sign.policy": "route",
+            "sign.selection": "diff",
+            "sign.fits": true,
+            "sign.longer_px": 157
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.087,
+          "end_ms": 0.538,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 523
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.622,
+          "end_ms": 24.757,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 25.023,
+          "end_ms": 25.227,
+          "values": {
+            "sign.selection": "diff"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 25.358,
+          "end_ms": 1656.918,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 123,
+            "gen_ai.usage.output_tokens": 23,
+            "gen_ai.usage.total_tokens": 146
+          }
+        },
+        {
+          "name": "execute_tool choose_pair",
+          "start_ms": 1657.107,
+          "end_ms": 1657.506,
+          "values": {
+            "sign.selection": "diff"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1657.602,
+          "end_ms": 1657.623,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 157
+          }
+        }
+      ]
+    },
+    {
+      "case": "p10",
+      "policy": "route",
+      "trace": "85dd4ff2752e4e94a09d1367e2591c06",
+      "answer": {
+        "a": "Inbound Line",
+        "b": "Outbound Line"
+      },
+      "measured": {
+        "width_px": {
+          "a": 128.0,
+          "b": 148.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Inbound Briarwick Line",
+            "b": "Outbound Briarwick Line"
+          },
+          "raw": "{\"a\": \"Inbound Briarwick Line\", \"b\": \"Outbound Briarwick Line\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 23,
+            "prompt_tokens": 115,
+            "total_tokens": 138,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.9756
+        }
+      ],
+      "elapsed": 1.9819259999785572,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Inbound Briarwi…",
+          "b": "Outbound Briar…"
+        },
+        "edges": {
+          "a": "Inbound…ick Line",
+          "b": "Outboun…ck Line"
+        },
+        "abbrev": {
+          "a": "Inbound…ick Line",
+          "b": "Outboun…ck Line"
+        },
+        "diff": {
+          "a": "Inbound Line",
+          "b": "Outbound Line"
+        },
+        "core": {
+          "a": "Inbound Line",
+          "b": "Outbound Line"
+        },
+        "once": {
+          "a": "Inbound Briarwick Line",
+          "b": "Outbound Briarwick Line"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 1981.425,
+          "values": {
+            "sign.case": "p10",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 148
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.085,
+          "end_ms": 0.671,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 247
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.796,
+          "end_ms": 3.817,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 4.181,
+          "end_ms": 4.314,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 4.396,
+          "end_ms": 1980.079,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 115,
+            "gen_ai.usage.output_tokens": 23,
+            "gen_ai.usage.total_tokens": 138
+          }
+        },
+        {
+          "name": "execute_tool choose_pair",
+          "start_ms": 1980.751,
+          "end_ms": 1981.095,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1981.29,
+          "end_ms": 1981.328,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 148
+          }
+        }
+      ]
+    },
+    {
+      "case": "p10",
+      "policy": "retry",
+      "trace": "baaf3d9075f24c3c9f2c8a3f368d5bbb",
+      "answer": {
+        "a": "Inbound Briarwick Line",
+        "b": "Outbound Briarwick Line"
+      },
+      "measured": {
+        "width_px": {
+          "a": 227.0,
+          "b": 247.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Inbound Briarwick Line",
+            "b": "Outbound Briarwick Line"
+          },
+          "raw": "{\"a\": \"Inbound Briarwick Line\", \"b\": \"Outbound Briarwick Line\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 23,
+            "prompt_tokens": 115,
+            "total_tokens": 138,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.0848
+        },
+        {
+          "answer": {
+            "a": "Inbound Briarwick Line",
+            "b": "Outbound Briarwick Line"
+          },
+          "raw": "{\"a\": \"Inbound Briarwick Line\", \"b\": \"Outbound Briarwick Line\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 23,
+            "prompt_tokens": 210,
+            "total_tokens": 233,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.5004
+        }
+      ],
+      "elapsed": 3.5878242501057684,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 3587.569,
+          "values": {
+            "sign.case": "p10",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 247
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.178,
+          "end_ms": 0.735,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 247
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.945,
+          "end_ms": 1085.854,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 115,
+            "gen_ai.usage.output_tokens": 23,
+            "gen_ai.usage.total_tokens": 138
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1086.525,
+          "end_ms": 1086.597,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 247
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1086.804,
+          "end_ms": 3587.263,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 210,
+            "gen_ai.usage.output_tokens": 23,
+            "gen_ai.usage.total_tokens": 233
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3587.466,
+          "end_ms": 3587.507,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 247
+          }
+        }
+      ]
+    },
+    {
+      "case": "p11",
+      "policy": "retry",
+      "trace": "6d25399eead845288e039f3284ff7128",
+      "answer": {
+        "a": "Mewfen Red Line",
+        "b": "Mewfen Blue Line"
+      },
+      "measured": {
+        "width_px": {
+          "a": 172.0,
+          "b": 177.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.0007359168957918882,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 0.58,
+          "values": {
+            "sign.case": "p11",
+            "sign.policy": "retry",
+            "sign.fits": true,
+            "sign.longer_px": 177
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.074,
+          "end_ms": 0.432,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 177
+          }
+        }
+      ]
+    },
+    {
+      "case": "p11",
+      "policy": "route",
+      "trace": "86923f626e294a94b0225dc2f96dbfa7",
+      "answer": {
+        "a": "Mewfen Red Line",
+        "b": "Mewfen Blue Line"
+      },
+      "measured": {
+        "width_px": {
+          "a": 172.0,
+          "b": 177.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.000526124844327569,
+      "selected": "original",
+      "choices": {},
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 0.375,
+          "values": {
+            "sign.case": "p11",
+            "sign.policy": "route",
+            "sign.selection": "original",
+            "sign.fits": true,
+            "sign.longer_px": 177
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.086,
+          "end_ms": 0.298,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 177
+          }
+        }
+      ]
+    },
+    {
+      "case": "p12",
+      "policy": "route",
+      "trace": "a5f3dfe3f2ab48d68ebafcefabd3b5a2",
+      "answer": {
+        "a": "Pinehatch Outer",
+        "b": "Pinehatch Inner"
+      },
+      "measured": {
+        "width_px": {
+          "a": 164.0,
+          "b": 156.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.005348209058865905,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Pinehatch Outer…",
+          "b": "Pinehatch Inner…"
+        },
+        "edges": {
+          "a": "Pinehat…latform",
+          "b": "Pinehat…latform"
+        },
+        "abbrev": {
+          "a": "Pinehat…latform",
+          "b": "Pinehat…latform"
+        },
+        "diff": {
+          "a": "Pinehatch Outer",
+          "b": "Pinehatch Inner"
+        },
+        "core": {
+          "a": "Pinehatch Outer",
+          "b": "Pinehatch Inner"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 4.958,
+          "values": {
+            "sign.case": "p12",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 164
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.129,
+          "end_ms": 0.776,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 260
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 1.005,
+          "end_ms": 4.422,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 4.641,
+          "end_ms": 4.778,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 4.877,
+          "end_ms": 4.897,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 164
+          }
+        }
+      ]
+    },
+    {
+      "case": "p12",
+      "policy": "retry",
+      "trace": "925d612f928f40189bf872f9e7167ac4",
+      "answer": {
+        "a": "外平台",
+        "b": "内平台"
+      },
+      "measured": {
+        "width_px": {
+          "a": 66.0,
+          "b": 66.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "外平台",
+            "b": "内平台"
+          },
+          "raw": "{\"a\": \"外平台\", \"b\": \"内平台\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 15,
+            "prompt_tokens": 115,
+            "total_tokens": 130,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.1793
+        }
+      ],
+      "elapsed": 1.1820222500246018,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 1181.844,
+          "values": {
+            "sign.case": "p12",
+            "sign.policy": "retry",
+            "sign.fits": true,
+            "sign.longer_px": 66
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.091,
+          "end_ms": 0.399,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 260
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.51,
+          "end_ms": 1179.855,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 115,
+            "gen_ai.usage.output_tokens": 15,
+            "gen_ai.usage.total_tokens": 130
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1180.156,
+          "end_ms": 1181.683,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 66
+          }
+        }
+      ]
+    },
+    {
+      "case": "p13",
+      "policy": "retry",
+      "trace": "d669a698d06e46cf98bb5fb32a1ce230",
+      "answer": {
+        "a": "Frostmarsh University South Campus Interchange",
+        "b": "Frostmarsh University North Campus Interchange"
+      },
+      "measured": {
+        "width_px": {
+          "a": 496.0,
+          "b": 498.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Frostmarsh University South Campus Interchange",
+            "b": "Frostmarsh University North Campus Interchange"
+          },
+          "raw": "{\"a\":\"Frostmarsh University South Campus Interchange\",\"b\":\"Frostmarsh University North Campus Interchange\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 24,
+            "prompt_tokens": 119,
+            "total_tokens": 143,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.7223
+        },
+        {
+          "answer": {
+            "a": "Frostmarsh University South Campus Interchange",
+            "b": "Frostmarsh University North Campus Interchange"
+          },
+          "raw": "{\"a\":\"Frostmarsh University South Campus Interchange\",\"b\":\"Frostmarsh University North Campus Interchange\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 24,
+            "prompt_tokens": 215,
+            "total_tokens": 239,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.3167
+        }
+      ],
+      "elapsed": 4.042916292091832,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 4042.716,
+          "values": {
+            "sign.case": "p13",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 498
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.113,
+          "end_ms": 0.713,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 498
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.862,
+          "end_ms": 1723.312,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 119,
+            "gen_ai.usage.output_tokens": 24,
+            "gen_ai.usage.total_tokens": 143
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1723.602,
+          "end_ms": 1723.663,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 498
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1725.039,
+          "end_ms": 4042.313,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 215,
+            "gen_ai.usage.output_tokens": 24,
+            "gen_ai.usage.total_tokens": 239
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 4042.551,
+          "end_ms": 4042.608,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 498
+          }
+        }
+      ]
+    },
+    {
+      "case": "p13",
+      "policy": "route",
+      "trace": "ef06206073af4cd58f07868db6ec0a46",
+      "answer": {
+        "a": "Frostmarsh South",
+        "b": "Frostmarsh N"
+      },
+      "measured": {
+        "width_px": {
+          "a": 179.0,
+          "b": 138.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.013734625186771154,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Frostmarsh Uni…",
+          "b": "Frostmarsh Uni…"
+        },
+        "edges": {
+          "a": "Frostma…change",
+          "b": "Frostma…change"
+        },
+        "abbrev": {
+          "a": "Frostma…change",
+          "b": "Frostma…change"
+        },
+        "diff": {
+          "a": "Frostmarsh South",
+          "b": "Frostmarsh N"
+        },
+        "core": {
+          "a": "Frostmarsh South",
+          "b": "Frostmarsh N"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 13.582,
+          "values": {
+            "sign.case": "p13",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 179
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.081,
+          "end_ms": 0.698,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 498
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.8,
+          "end_ms": 13.211,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 13.328,
+          "end_ms": 13.446,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 13.517,
+          "end_ms": 13.535,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 179
+          }
+        }
+      ]
+    },
+    {
+      "case": "p14",
+      "policy": "route",
+      "trace": "ae05d9534e5b44a5b578778e7127f304",
+      "answer": {
+        "a": "Ivyshoal Express",
+        "b": "Ivyshoal Local"
+      },
+      "measured": {
+        "width_px": {
+          "a": 168.0,
+          "b": 143.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.002790957922115922,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Ivyshoal Ferry E…",
+          "b": "Ivyshoal Ferry L…"
+        },
+        "edges": {
+          "a": "Ivyshoal…Express",
+          "b": "Ivyshoal…ry Local"
+        },
+        "abbrev": {
+          "a": "Ivyshoal…rry Exp",
+          "b": "Ivyshoal…ry Local"
+        },
+        "diff": {
+          "a": "Ivyshoal Express",
+          "b": "Ivyshoal Local"
+        },
+        "core": {
+          "a": "Ivyshoal Express",
+          "b": "Ivyshoal Local"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 2.624,
+          "values": {
+            "sign.case": "p14",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 168
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.087,
+          "end_ms": 0.397,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 227
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.503,
+          "end_ms": 2.299,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 2.385,
+          "end_ms": 2.492,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 2.561,
+          "end_ms": 2.578,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 168
+          }
+        }
+      ]
+    },
+    {
+      "case": "p14",
+      "policy": "retry",
+      "trace": "fa6f86ecdccf43a2a51726bc0668a28f",
+      "answer": {
+        "a": "Ivyshoal Ferry Express",
+        "b": "Ivyshoal Ferry Local"
+      },
+      "measured": {
+        "width_px": {
+          "a": 227.0,
+          "b": 202.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Ivyshoal Ferry Express",
+            "b": "Ivyshoal Ferry Local"
+          },
+          "raw": "{\"a\":\"Ivyshoal Ferry Express\",\"b\":\"Ivyshoal Ferry Local\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 22,
+            "prompt_tokens": 117,
+            "total_tokens": 139,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.2799
+        },
+        {
+          "answer": {
+            "a": "Ivyshoal Ferry Express",
+            "b": "Ivyshoal Ferry Local"
+          },
+          "raw": "{\"a\":\"Ivyshoal Ferry Express\",\"b\":\"Ivyshoal Ferry Local\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 22,
+            "prompt_tokens": 211,
+            "total_tokens": 233,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.2773
+        }
+      ],
+      "elapsed": 3.558541749836877,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 3558.422,
+          "values": {
+            "sign.case": "p14",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 227
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.059,
+          "end_ms": 0.251,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 227
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.323,
+          "end_ms": 1280.27,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 117,
+            "gen_ai.usage.output_tokens": 22,
+            "gen_ai.usage.total_tokens": 139
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1280.594,
+          "end_ms": 1280.663,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 227
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1280.828,
+          "end_ms": 3558.167,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 211,
+            "gen_ai.usage.output_tokens": 22,
+            "gen_ai.usage.total_tokens": 233
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3558.323,
+          "end_ms": 3558.358,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 227
+          }
+        }
+      ]
+    },
+    {
+      "case": "p15",
+      "policy": "retry",
+      "trace": "ac5fba081a744534ab6eb43db7027c75",
+      "answer": {
+        "a": "上马洛夫城际客运站",
+        "b": "下马洛夫城际客运站"
+      },
+      "measured": {
+        "width_px": {
+          "a": 198.0,
+          "b": 198.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "上马洛夫城际客运站入口",
+            "b": "下马洛夫城际客运站入口"
+          },
+          "raw": "{\"a\":\"上马洛夫城际客运站入口\", \"b\":\"下马洛夫城际客运站入口\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 25,
+            "prompt_tokens": 119,
+            "total_tokens": 144,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.8758
+        },
+        {
+          "answer": {
+            "a": "上马洛夫城际客运站",
+            "b": "下马洛夫城际客运站"
+          },
+          "raw": "{\"a\": \"上马洛夫城际客运站\", \"b\": \"下马洛夫城际客运站\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 25,
+            "prompt_tokens": 216,
+            "total_tokens": 241,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.3346
+        }
+      ],
+      "elapsed": 4.222404042026028,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 4222.247,
+          "values": {
+            "sign.case": "p15",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 198
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.087,
+          "end_ms": 0.613,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 518
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.724,
+          "end_ms": 1876.644,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 119,
+            "gen_ai.usage.output_tokens": 25,
+            "gen_ai.usage.total_tokens": 144
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1876.966,
+          "end_ms": 1886.637,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 242
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1886.977,
+          "end_ms": 4221.724,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 216,
+            "gen_ai.usage.output_tokens": 25,
+            "gen_ai.usage.total_tokens": 241
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 4221.913,
+          "end_ms": 4222.172,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 198
+          }
+        }
+      ]
+    },
+    {
+      "case": "p15",
+      "policy": "route",
+      "trace": "cf0eb33fb08c4e66952683a322bf80a4",
+      "answer": {
+        "a": "Upper Regional",
+        "b": "Lower Regional"
+      },
+      "measured": {
+        "width_px": {
+          "a": 153.0,
+          "b": 155.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.027898124884814024,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Upper Mallowfo…",
+          "b": "Lower Mallowfo…"
+        },
+        "edges": {
+          "a": "Upper M…ntrance",
+          "b": "Lower M…trance"
+        },
+        "abbrev": {
+          "a": "Upper M…ntrance",
+          "b": "Lower M…trance"
+        },
+        "diff": {
+          "a": "Upper Regional",
+          "b": "Lower Regional"
+        },
+        "core": {
+          "a": "Upper Regional",
+          "b": "Lower Regional"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 27.526,
+          "values": {
+            "sign.case": "p15",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 155
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.116,
+          "end_ms": 0.741,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 518
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.896,
+          "end_ms": 26.585,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 26.91,
+          "end_ms": 27.178,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 27.35,
+          "end_ms": 27.388,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 155
+          }
+        }
+      ]
+    },
+    {
+      "case": "p16",
+      "policy": "route",
+      "trace": "3fc75488041745f290197dd99c4f4552",
+      "answer": {
+        "a": "Mistdock East",
+        "b": "Mistdock West"
+      },
+      "measured": {
+        "width_px": {
+          "a": 142.0,
+          "b": 149.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.0006439581047743559,
+      "selected": "original",
+      "choices": {},
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 0.431,
+          "values": {
+            "sign.case": "p16",
+            "sign.policy": "route",
+            "sign.selection": "original",
+            "sign.fits": true,
+            "sign.longer_px": 149
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.101,
+          "end_ms": 0.338,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 149
+          }
+        }
+      ]
+    },
+    {
+      "case": "p16",
+      "policy": "retry",
+      "trace": "d1435c4d06584ea1ac06aeffc92ff2a3",
+      "answer": {
+        "a": "Mistdock East",
+        "b": "Mistdock West"
+      },
+      "measured": {
+        "width_px": {
+          "a": 142.0,
+          "b": 149.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.0009084998164325953,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 0.692,
+          "values": {
+            "sign.case": "p16",
+            "sign.policy": "retry",
+            "sign.fits": true,
+            "sign.longer_px": 149
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.121,
+          "end_ms": 0.581,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 149
+          }
+        }
+      ]
+    },
+    {
+      "case": "p17",
+      "policy": "retry",
+      "trace": "962f5d95e25e4fbbadb06811e6c1f0f2",
+      "answer": {
+        "a": "202.0",
+        "b": "202.0"
+      },
+      "measured": {
+        "width_px": {
+          "a": 62.0,
+          "b": 62.0
+        },
+        "same": true,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "银 Pebblehaven Line",
+            "b": "金 Pebblehaven Line"
+          },
+          "raw": "{\"a\": \"银 Pebblehaven Line\", \"b\": \"金 Pebblehaven Line\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 21,
+            "prompt_tokens": 113,
+            "total_tokens": 134,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.9887
+        },
+        {
+          "answer": {
+            "a": "202.0",
+            "b": "202.0"
+          },
+          "raw": "{\"a\": \"202.0\", \"b\": \"202.0\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 21,
+            "prompt_tokens": 206,
+            "total_tokens": 227,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.4956
+        }
+      ],
+      "elapsed": 4.487801749957725,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 4487.522,
+          "values": {
+            "sign.case": "p17",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 62
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.132,
+          "end_ms": 0.509,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 235
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.647,
+          "end_ms": 1989.51,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 113,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 134
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1989.935,
+          "end_ms": 1990.956,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 202
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1991.209,
+          "end_ms": 4486.975,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 206,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 227
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 4487.264,
+          "end_ms": 4487.416,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 62
+          }
+        }
+      ]
+    },
+    {
+      "case": "p17",
+      "policy": "route",
+      "trace": "e5732d5009ff4b4db30b4804198bfcc7",
+      "answer": {
+        "a": "Silver Line",
+        "b": "Gold Line"
+      },
+      "measured": {
+        "width_px": {
+          "a": 101.0,
+          "b": 95.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "银 Pebblehaven Line",
+            "b": "金 Pebblehaven Line"
+          },
+          "raw": "{\"a\": \"银 Pebblehaven Line\", \"b\": \"金 Pebblehaven Line\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 21,
+            "prompt_tokens": 113,
+            "total_tokens": 134,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.6871
+        }
+      ],
+      "elapsed": 1.6962261251173913,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Silver Pebbleha…",
+          "b": "Gold Pebblehav…"
+        },
+        "edges": {
+          "a": "Silver P…ven Line",
+          "b": "Gold Peb…en Line"
+        },
+        "abbrev": {
+          "a": "Silver P…ven Line",
+          "b": "Gold Peb…en Line"
+        },
+        "diff": {
+          "a": "Silver Line",
+          "b": "Gold Line"
+        },
+        "core": {
+          "a": "Silver Line",
+          "b": "Gold Line"
+        },
+        "once": {
+          "a": "银 Pebblehaven Line",
+          "b": "金 Pebblehaven Line"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 1695.996,
+          "values": {
+            "sign.case": "p17",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 101
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.152,
+          "end_ms": 0.69,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 235
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.899,
+          "end_ms": 6.742,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 7.004,
+          "end_ms": 7.203,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 7.347,
+          "end_ms": 1694.627,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 113,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 134
+          }
+        },
+        {
+          "name": "execute_tool choose_pair",
+          "start_ms": 1694.921,
+          "end_ms": 1695.667,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1695.847,
+          "end_ms": 1695.888,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 101
+          }
+        }
+      ]
+    },
+    {
+      "case": "p18",
+      "policy": "route",
+      "trace": "c0067b0bf14848eeaabf1b44b7df71f5",
+      "answer": {
+        "a": "Thornquay Canal",
+        "b": "Thornquay Plaza"
+      },
+      "measured": {
+        "width_px": {
+          "a": 173.0,
+          "b": 171.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.007439417066052556,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Thornquay Can…",
+          "b": "Thornquay Plaz…"
+        },
+        "edges": {
+          "a": "Thornqua…al Exit",
+          "b": "Thornqu…za Exit"
+        },
+        "abbrev": {
+          "a": "Thornqua…al Exit",
+          "b": "Thornqu…za Exit"
+        },
+        "diff": {
+          "a": "Thornquay Canal",
+          "b": "Thornquay Plaza"
+        },
+        "core": {
+          "a": "Thornquay Canal",
+          "b": "Thornquay Plaza"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 7.162,
+          "values": {
+            "sign.case": "p18",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 173
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.168,
+          "end_ms": 1.579,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 217
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 1.945,
+          "end_ms": 6.224,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 6.474,
+          "end_ms": 6.761,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 7.001,
+          "end_ms": 7.047,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 173
+          }
+        }
+      ]
+    },
+    {
+      "case": "p18",
+      "policy": "retry",
+      "trace": "cdbae0953f05424590108e44e945317c",
+      "answer": {
+        "a": " Thornquay Canal Exit",
+        "b": " Thornquay Plaza Exit"
+      },
+      "measured": {
+        "width_px": {
+          "a": 221.0,
+          "b": 219.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": " Thornquay Canal Exit",
+            "b": " Thornquay Plaza Exit"
+          },
+          "raw": "{\"a\":\" Thornquay Canal Exit\", \"b\":\" Thornquay Plaza Exit\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 19,
+            "prompt_tokens": 115,
+            "total_tokens": 134,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.8401
+        },
+        {
+          "answer": {
+            "a": " Thornquay Canal Exit",
+            "b": " Thornquay Plaza Exit"
+          },
+          "raw": "{\"a\":\" Thornquay Canal Exit\", \"b\":\" Thornquay Plaza Exit\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 19,
+            "prompt_tokens": 206,
+            "total_tokens": 225,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.4222
+        }
+      ],
+      "elapsed": 3.265417582821101,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 3265.137,
+          "values": {
+            "sign.case": "p18",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 221
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.158,
+          "end_ms": 0.551,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 217
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.964,
+          "end_ms": 1841.216,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 115,
+            "gen_ai.usage.output_tokens": 19,
+            "gen_ai.usage.total_tokens": 134
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1841.542,
+          "end_ms": 1842.043,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 221
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1842.29,
+          "end_ms": 3264.626,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 206,
+            "gen_ai.usage.output_tokens": 19,
+            "gen_ai.usage.total_tokens": 225
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3264.921,
+          "end_ms": 3264.991,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 221
+          }
+        }
+      ]
+    },
+    {
+      "case": "p19",
+      "policy": "retry",
+      "trace": "275bd4a66a7240b9a1e1a0604e14984e",
+      "answer": {
+        "a": "东瑞沃普站",
+        "b": "西瑞沃普站"
+      },
+      "measured": {
+        "width_px": {
+          "a": 110.0,
+          "b": 110.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "东瑞沃普站",
+            "b": "西瑞沃普站"
+          },
+          "raw": "{\"a\": \"东瑞沃普站\", \"b\": \"西瑞沃普站\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 21,
+            "prompt_tokens": 113,
+            "total_tokens": 134,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.8331
+        }
+      ],
+      "elapsed": 1.8420614169444889,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 1841.77,
+          "values": {
+            "sign.case": "p19",
+            "sign.policy": "retry",
+            "sign.fits": true,
+            "sign.longer_px": 110
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.142,
+          "end_ms": 0.622,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 241
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.794,
+          "end_ms": 1834.029,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 113,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 134
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1834.296,
+          "end_ms": 1841.506,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 110
+          }
+        }
+      ]
+    },
+    {
+      "case": "p19",
+      "policy": "route",
+      "trace": "7894dc185c1746edbcf3ea95847dc73a",
+      "answer": {
+        "a": "E Rushgrove Stn",
+        "b": "W Rushgrove Stn"
+      },
+      "measured": {
+        "width_px": {
+          "a": 162.0,
+          "b": 170.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.004243833012878895,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "East Rushgrove…",
+          "b": "West Rushgrove…"
+        },
+        "edges": {
+          "a": "East Rus…Station",
+          "b": "West Ru…Station"
+        },
+        "abbrev": {
+          "a": "E Rushgrove Stn",
+          "b": "W Rushgrove Stn"
+        },
+        "diff": {
+          "a": "E Rushgrove Stn",
+          "b": "W Rushgrove Stn"
+        },
+        "core": {
+          "a": "E Rushgrove Stn",
+          "b": "W Rushgrove Stn"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 4.048,
+          "values": {
+            "sign.case": "p19",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 170
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.109,
+          "end_ms": 0.476,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 241
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.594,
+          "end_ms": 3.566,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 3.737,
+          "end_ms": 3.881,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3.97,
+          "end_ms": 3.991,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 170
+          }
+        }
+      ]
+    },
+    {
+      "case": "p20",
+      "policy": "route",
+      "trace": "12b7b56827bf454589ef8d82e7054f2e",
+      "answer": {
+        "a": "Fernspire Intl T 1",
+        "b": "Fernspire Intl T 3"
+      },
+      "measured": {
+        "width_px": {
+          "a": 164.0,
+          "b": 167.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.013126875041052699,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "Fernspire Intern…",
+          "b": "Fernspire Intern…"
+        },
+        "edges": {
+          "a": "Fernspir…rminal 1",
+          "b": "Fernspir…rminal 3"
+        },
+        "abbrev": {
+          "a": "Fernspir…Arpt T 1",
+          "b": "Fernspir…rpt T 3"
+        },
+        "diff": {
+          "a": "Fernspire Intl T 1",
+          "b": "Fernspire Intl T 3"
+        },
+        "core": {
+          "a": "Fernspire Intl T 1",
+          "b": "Fernspire Intl T 3"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 12.852,
+          "values": {
+            "sign.case": "p20",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 167
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.2,
+          "end_ms": 0.947,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 418
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 1.129,
+          "end_ms": 12.393,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 12.561,
+          "end_ms": 12.705,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 12.781,
+          "end_ms": 12.8,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 167
+          }
+        }
+      ]
+    },
+    {
+      "case": "p20",
+      "policy": "retry",
+      "trace": "27b89b1559404bd7a5907d3458a2478a",
+      "answer": {
+        "a": "Fernspire International Airport Terminal 1",
+        "b": "Fernspire International Airport Terminal 3"
+      },
+      "measured": {
+        "width_px": {
+          "a": 415.0,
+          "b": 418.0
+        },
+        "same": false,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "Fernspire International Airport Terminal 1",
+            "b": "Fernspire International Airport Terminal 3"
+          },
+          "raw": "{\"a\":\"Fernspire International Airport Terminal 1\", \"b\":\"Fernspire International Airport Terminal 3\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 27,
+            "prompt_tokens": 121,
+            "total_tokens": 148,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.2635
+        },
+        {
+          "answer": {
+            "a": "Fernspire International Airport Terminal 1",
+            "b": "Fernspire International Airport Terminal 3"
+          },
+          "raw": "{\"a\": \"Fernspire International Airport Terminal 1\", \"b\": \"Fernspire International Airport Terminal 3\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 29,
+            "prompt_tokens": 220,
+            "total_tokens": 249,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 2.5814
+        }
+      ],
+      "elapsed": 3.8473062079865485,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 3847.102,
+          "values": {
+            "sign.case": "p20",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 418
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.12,
+          "end_ms": 0.668,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 418
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.808,
+          "end_ms": 1264.441,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 121,
+            "gen_ai.usage.output_tokens": 27,
+            "gen_ai.usage.total_tokens": 148
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1264.739,
+          "end_ms": 1264.795,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 418
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 1264.962,
+          "end_ms": 3846.472,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 220,
+            "gen_ai.usage.output_tokens": 29,
+            "gen_ai.usage.total_tokens": 249
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 3846.78,
+          "end_ms": 3846.834,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 418
+          }
+        }
+      ]
+    }
+  ]
+}

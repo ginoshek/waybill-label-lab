@@ -1,0 +1,211 @@
+{
+  "started": "2026-12-19T18:57:52.335013+00:00",
+  "runs": [
+    {
+      "case": "p02",
+      "policy": "retry",
+      "trace": "7a89aee3814446b5bf6862e553ad7604",
+      "answer": {
+        "a": "186.0",
+        "b": "186.0"
+      },
+      "measured": {
+        "width_px": {
+          "a": 56.0,
+          "b": 56.0
+        },
+        "same": true,
+        "ok": false
+      },
+      "calls": [
+        {
+          "answer": {
+            "a": "东 juniperhollow 堵",
+            "b": "西 juniperhollow 堵"
+          },
+          "raw": "{\"a\": \"东 juniperhollow 堵\", \"b\": \"西 juniperhollow 堵\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 27,
+            "prompt_tokens": 115,
+            "total_tokens": 142,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 0.6488
+        },
+        {
+          "answer": {
+            "a": "186.0",
+            "b": "186.0"
+          },
+          "raw": "{\"a\": \"186.0\", \"b\": \"186.0\"}",
+          "finish": "stop",
+          "tokens": {
+            "completion_tokens": 21,
+            "prompt_tokens": 214,
+            "total_tokens": 235,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "sec": 1.4404
+        }
+      ],
+      "elapsed": 2.0943612090777606,
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRetry",
+          "start_ms": 0.0,
+          "end_ms": 2094.11,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "retry",
+            "sign.fits": false,
+            "sign.longer_px": 56
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.099,
+          "end_ms": 2.81,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 240
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 2.992,
+          "end_ms": 651.868,
+          "values": {
+            "sign.round": 1,
+            "gen_ai.usage.input_tokens": 115,
+            "gen_ai.usage.output_tokens": 27,
+            "gen_ai.usage.total_tokens": 142
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 652.121,
+          "end_ms": 652.942,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 186
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 653.046,
+          "end_ms": 2093.563,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 214,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 235
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 2093.786,
+          "end_ms": 2093.998,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 56
+          }
+        }
+      ]
+    },
+    {
+      "case": "p02",
+      "policy": "route",
+      "trace": "3b006aa13269417c94492eb75a8cf683",
+      "answer": {
+        "a": "E Juniperhollow",
+        "b": "W Juniperhollow"
+      },
+      "measured": {
+        "width_px": {
+          "a": 157.0,
+          "b": 165.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "calls": [],
+      "elapsed": 0.010387375019490719,
+      "selected": "core",
+      "choices": {
+        "lead": {
+          "a": "East Juniperholl…",
+          "b": "West Juniperhol…"
+        },
+        "edges": {
+          "a": "East Jun…low Pier",
+          "b": "West Ju…ow Pier"
+        },
+        "abbrev": {
+          "a": "E Junipe…low Pier",
+          "b": "W Junip…ow Pier"
+        },
+        "diff": {
+          "a": "E Juniperhollow",
+          "b": "W Juniperhollow"
+        },
+        "core": {
+          "a": "E Juniperhollow",
+          "b": "W Juniperhollow"
+        }
+      },
+      "timeline": [
+        {
+          "name": "invoke_agent WaybillRoute",
+          "start_ms": 0.0,
+          "end_ms": 10.21,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "route",
+            "sign.selection": "core",
+            "sign.fits": true,
+            "sign.longer_px": 165
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 0.098,
+          "end_ms": 0.42,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 240
+          }
+        },
+        {
+          "name": "execute_tool build_candidates",
+          "start_ms": 0.525,
+          "end_ms": 9.634,
+          "values": {
+            "sign.candidates": 5
+          }
+        },
+        {
+          "name": "execute_tool rank_candidates",
+          "start_ms": 9.876,
+          "end_ms": 10.033,
+          "values": {
+            "sign.selection": "core"
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 10.126,
+          "end_ms": 10.148,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 165
+          }
+        }
+      ]
+    }
+  ]
+}

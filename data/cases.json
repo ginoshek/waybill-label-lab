@@ -1,0 +1,102 @@
+[
+  {
+    "id": "p01",
+    "a": "Elmpond Gate 2",
+    "b": "Elmpond Gate 4"
+  },
+  {
+    "id": "p02",
+    "a": "East Juniperhollow Pier",
+    "b": "West Juniperhollow Pier"
+  },
+  {
+    "id": "p03",
+    "a": "Cloudmoss Riverside North Entrance Shuttle Stop",
+    "b": "Cloudmoss Riverside South Entrance Shuttle Stop"
+  },
+  {
+    "id": "p04",
+    "a": "Birchpool Station Upper",
+    "b": "Birchpool Station Lower"
+  },
+  {
+    "id": "p05",
+    "a": "West Willowquay Waterfront Exhibition Centre",
+    "b": "East Willowquay Waterfront Exhibition Centre"
+  },
+  {
+    "id": "p06",
+    "a": "Hazelreach Garden Gate",
+    "b": "Hazelreach Market Gate"
+  },
+  {
+    "id": "p07",
+    "a": "North Reedfen",
+    "b": "South Reedfen"
+  },
+  {
+    "id": "p08",
+    "a": "Larchmere Park Exit 3",
+    "b": "Larchmere Park Exit 8"
+  },
+  {
+    "id": "p09",
+    "a": "Cloverwharf Metropolitan Rail Terminus Arrivals",
+    "b": "Cloverwharf Metropolitan Rail Terminus Departures"
+  },
+  {
+    "id": "p10",
+    "a": "Inbound Briarwick Line",
+    "b": "Outbound Briarwick Line"
+  },
+  {
+    "id": "p11",
+    "a": "Mewfen Red Line",
+    "b": "Mewfen Blue Line"
+  },
+  {
+    "id": "p12",
+    "a": "Pinehatch Outer Platform",
+    "b": "Pinehatch Inner Platform"
+  },
+  {
+    "id": "p13",
+    "a": "Frostmarsh University South Campus Interchange",
+    "b": "Frostmarsh University North Campus Interchange"
+  },
+  {
+    "id": "p14",
+    "a": "Ivyshoal Ferry Express",
+    "b": "Ivyshoal Ferry Local"
+  },
+  {
+    "id": "p15",
+    "a": "Upper Mallowford Regional Coach Station Entrance",
+    "b": "Lower Mallowford Regional Coach Station Entrance"
+  },
+  {
+    "id": "p16",
+    "a": "Mistdock East",
+    "b": "Mistdock West"
+  },
+  {
+    "id": "p17",
+    "a": "Silver Pebblehaven Line",
+    "b": "Gold Pebblehaven Line"
+  },
+  {
+    "id": "p18",
+    "a": "Thornquay Canal Exit",
+    "b": "Thornquay Plaza Exit"
+  },
+  {
+    "id": "p19",
+    "a": "East Rushgrove Station",
+    "b": "West Rushgrove Station"
+  },
+  {
+    "id": "p20",
+    "a": "Fernspire International Airport Terminal 1",
+    "b": "Fernspire International Airport Terminal 3"
+  }
+]

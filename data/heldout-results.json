@@ -1,0 +1,1396 @@
+{
+  "totals": {
+    "lead": {
+      "both": 6,
+      "meaning": 6,
+      "fit": 14,
+      "failed": [
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p08",
+        "p09",
+        "p10",
+        "p13",
+        "p14",
+        "p15",
+        "p17",
+        "p18",
+        "p20"
+      ]
+    },
+    "once": {
+      "both": 4,
+      "meaning": 12,
+      "fit": 7,
+      "failed": [
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p08",
+        "p09",
+        "p10",
+        "p12",
+        "p13",
+        "p14",
+        "p15",
+        "p17",
+        "p18",
+        "p19",
+        "p20"
+      ]
+    },
+    "retry": {
+      "both": 4,
+      "meaning": 12,
+      "fit": 7,
+      "failed": [
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p08",
+        "p09",
+        "p10",
+        "p12",
+        "p13",
+        "p14",
+        "p15",
+        "p17",
+        "p18",
+        "p19",
+        "p20"
+      ],
+      "tokens": 5282,
+      "calls": 29,
+      "extraCalls": 13,
+      "extraTokens": 3057,
+      "median": 3.3778356874827296,
+      "p95": 5.2162857498042285,
+      "total": 55.757650999352336,
+      "byMethod": {
+        "retry": 20
+      }
+    },
+    "route": {
+      "both": 15,
+      "meaning": 15,
+      "fit": 20,
+      "failed": [
+        "p06",
+        "p09",
+        "p10",
+        "p15",
+        "p17"
+      ],
+      "tokens": 548,
+      "calls": 4,
+      "extraCalls": 0,
+      "extraTokens": 0,
+      "median": 0.006661312538199127,
+      "p95": 1.591364499880001,
+      "total": 6.540798292728141,
+      "byMethod": {
+        "original": 4,
+        "core": 15,
+        "diff": 1
+      }
+    },
+    "rules": {
+      "both": 15,
+      "meaning": 15,
+      "fit": 20,
+      "failed": [
+        "p06",
+        "p09",
+        "p10",
+        "p15",
+        "p17"
+      ]
+    }
+  },
+  "items": {
+    "p01": {
+      "retry": {
+        "answer": {
+          "a": "Elmpond Gate 2",
+          "b": "Elmpond Gate 4"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 163.0,
+        "latency": 0.006699917139485478,
+        "trace": "47c3854f61d346b490ea515a81719d67",
+        "tokens": [],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Elmpond Gate 2",
+          "b": "Elmpond Gate 4"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 163.0
+      },
+      "route": {
+        "answer": {
+          "a": "Elmpond Gate 2",
+          "b": "Elmpond Gate 4"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 163.0,
+        "latency": 0.0005696250591427088,
+        "trace": "c74c55b2900b44778147fa27dd8cae82",
+        "tokens": [],
+        "selected": "original"
+      },
+      "lead": {
+        "answer": {
+          "a": "Elmpond Gate 2",
+          "b": "Elmpond Gate 4"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 163.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Elmpond Gate 2",
+          "b": "Elmpond Gate 4"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 163.0
+      }
+    },
+    "p02": {
+      "retry": {
+        "answer": {
+          "a": "186.0",
+          "b": "186.0"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 56.0,
+        "latency": 2.3359658329281956,
+        "trace": "db9d07ccea744284962b6c09c74e6e63",
+        "tokens": [
+          142,
+          235
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "东 juniperhollow 堵",
+          "b": "西 juniperhollow 堵"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 186.0
+      },
+      "route": {
+        "answer": {
+          "a": "E Juniperhollow",
+          "b": "W Juniperhollow"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 165.0,
+        "latency": 0.006525832926854491,
+        "trace": "dfecc420e1a24d75aec9d8e75274cad9",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "East Juniperholl…",
+          "b": "West Juniperhol…"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 177.0
+      },
+      "rules": {
+        "answer": {
+          "a": "E Juniperhollow",
+          "b": "W Juniperhollow"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 165.0
+      }
+    },
+    "p03": {
+      "retry": {
+        "answer": {
+          "a": "云雾湖公园南入口",
+          "b": "云雾湖公园北入口"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 176.0,
+        "latency": 1.6148880829568952,
+        "trace": "f624d0f02cc94702b02d78ae146db5e8",
+        "tokens": [
+          142
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "云雾湖公园南入口",
+          "b": "云雾湖公园北入口"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 176.0
+      },
+      "route": {
+        "answer": {
+          "a": "Cloudmoss North",
+          "b": "Cloudmoss S Stop"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 177.0,
+        "latency": 0.027492291992530227,
+        "trace": "090d015457844f848db678c940e8ec73",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Cloudmoss Rive…",
+          "b": "Cloudmoss Rive…"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 173.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Cloudmoss North",
+          "b": "Cloudmoss S Stop"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 177.0
+      }
+    },
+    "p04": {
+      "retry": {
+        "answer": {
+          "a": "Birchpool Station Upper",
+          "b": "Birchpool Station Lower"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 241.0,
+        "latency": 2.9051703750155866,
+        "trace": "10151750072947de8f8f0ef2c9d2455c",
+        "tokens": [
+          136,
+          229
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Birchpool Station Upper",
+          "b": "Birchpool Station Lower"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 241.0
+      },
+      "route": {
+        "answer": {
+          "a": "Birchpool Upper",
+          "b": "Birchpool Lower"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 164.0,
+        "latency": 0.006796792149543762,
+        "trace": "7e17c499cd2348799b131ea07dd0f426",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Birchpool Statio…",
+          "b": "Birchpool Statio…"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 177.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Birchpool Upper",
+          "b": "Birchpool Lower"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 164.0
+      }
+    },
+    "p05": {
+      "retry": {
+        "answer": {
+          "a": "West Willowquay Waterfront Exhibition Centre",
+          "b": "East Willowquay Waterfront Exhibition Centre"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 473.0,
+        "latency": 3.621472624829039,
+        "trace": "3a505bef8f0143a38581b17a72dc37af",
+        "tokens": [
+          143,
+          242
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "West Willowquay Waterfront Exhibition Centre",
+          "b": "East Willowquay Waterfront Exhibition Centre"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 473.0
+      },
+      "route": {
+        "answer": {
+          "a": "West Willowquay",
+          "b": "East Willowquay"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 174.0,
+        "latency": 0.03403812483884394,
+        "trace": "bcbb37c9b3874907b0ef9abc2e28d517",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "West Willowqua…",
+          "b": "East Willowqua…"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 178.0
+      },
+      "rules": {
+        "answer": {
+          "a": "West Willowquay",
+          "b": "East Willowquay"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 174.0
+      }
+    },
+    "p06": {
+      "retry": {
+        "answer": {
+          "a": "Hazelreach Market Gate",
+          "b": "Hazelreach Garden Gate"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 252.0,
+        "latency": 3.9398088338784873,
+        "trace": "b611e15031d84b97a9234c892a3b747c",
+        "tokens": [
+          130,
+          220
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Hazelreach Gate",
+          "b": "Hazelreach Market Gate"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 249.0
+      },
+      "route": {
+        "answer": {
+          "a": "Garden Gate",
+          "b": "Market Gate"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 133.0,
+        "latency": 2.2153023751452565,
+        "trace": "392a0ed51618478cb2d6efe2bab84ccb",
+        "tokens": [
+          130
+        ],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Hazelreach Gar…",
+          "b": "Hazelreach Mar…"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 177.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Garden Gate",
+          "b": "Market Gate"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 133.0
+      }
+    },
+    "p07": {
+      "retry": {
+        "answer": {
+          "a": "North Reedfen",
+          "b": "South Reedfen"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0,
+        "latency": 0.0006646658293902874,
+        "trace": "0b3c002f1577406d8ee812d11e75ca31",
+        "tokens": [],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "North Reedfen",
+          "b": "South Reedfen"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0
+      },
+      "route": {
+        "answer": {
+          "a": "North Reedfen",
+          "b": "South Reedfen"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0,
+        "latency": 0.00037933397106826305,
+        "trace": "ae25480baa454cce9f90bca32d5b1b70",
+        "tokens": [],
+        "selected": "original"
+      },
+      "lead": {
+        "answer": {
+          "a": "North Reedfen",
+          "b": "South Reedfen"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0
+      },
+      "rules": {
+        "answer": {
+          "a": "North Reedfen",
+          "b": "South Reedfen"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0
+      }
+    },
+    "p08": {
+      "retry": {
+        "answer": {
+          "a": "Larchmere Park Exit 3",
+          "b": "Larchmere Park Exit 8"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 222.0,
+        "latency": 3.929788874927908,
+        "trace": "ffce5f60445b4a059708292dd1f13b76",
+        "tokens": [
+          142,
+          239
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Larchmere Park Exit 3",
+          "b": "Larchmere Park Exit 8"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 222.0
+      },
+      "route": {
+        "answer": {
+          "a": "Larchmere Park 3",
+          "b": "Larchmere Park 8"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 178.0,
+        "latency": 0.0023032501339912415,
+        "trace": "9fadc80399dc4d34ac770179b91677ba",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Larchmere Park…",
+          "b": "Larchmere Park…"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 177.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Larchmere Park 3",
+          "b": "Larchmere Park 8"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 178.0
+      }
+    },
+    "p09": {
+      "retry": {
+        "answer": {
+          "a": "Cloverwharf Metropolitan Rail Terminus",
+          "b": "Cloverwharf Metropolitan Rail Terminus"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 403.0,
+        "latency": 3.7338360000867397,
+        "trace": "3b873b3955d74b8c98da49160b93f5d2",
+        "tokens": [
+          146,
+          245
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": " Cloverwharf Metropolitan Rail Terminus",
+          "b": " Cloverwharf Metropolitan Rail Terminus"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 407.0
+      },
+      "route": {
+        "answer": {
+          "a": "Rail Arrivals",
+          "b": "Rail Departures"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 157.0,
+        "latency": 1.3399497088976204,
+        "trace": "b2e166916e624d369184da8ec9866bb2",
+        "tokens": [
+          146
+        ],
+        "selected": "diff"
+      },
+      "lead": {
+        "answer": {
+          "a": "Cloverwharf Me…",
+          "b": "Cloverwharf Me…"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 179.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Rail Arrivals",
+          "b": "Rail Departures"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 157.0
+      }
+    },
+    "p10": {
+      "retry": {
+        "answer": {
+          "a": "Inbound Briarwick Line",
+          "b": "Outbound Briarwick Line"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 247.0,
+        "latency": 3.255447292001918,
+        "trace": "549a507f917440988473bce2878dc8e9",
+        "tokens": [
+          138,
+          233
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Inbound Briarwick Line",
+          "b": "Outbound Briarwick Line"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 247.0
+      },
+      "route": {
+        "answer": {
+          "a": "Inbound Line",
+          "b": "Outbound Line"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 148.0,
+        "latency": 1.232837500050664,
+        "trace": "8ec77d07b27b4b879b904f9f797f8bf5",
+        "tokens": [
+          138
+        ],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Inbound Briarwi…",
+          "b": "Outbound Briar…"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 175.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Inbound Line",
+          "b": "Outbound Line"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 148.0
+      }
+    },
+    "p11": {
+      "retry": {
+        "answer": {
+          "a": "Mewfen Red Line",
+          "b": "Mewfen Blue Line"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 177.0,
+        "latency": 0.0005259169265627861,
+        "trace": "8cd08a235e0f40eab9ec56f94e608b7f",
+        "tokens": [],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Mewfen Red Line",
+          "b": "Mewfen Blue Line"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 177.0
+      },
+      "route": {
+        "answer": {
+          "a": "Mewfen Red Line",
+          "b": "Mewfen Blue Line"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 177.0,
+        "latency": 0.00032304180786013603,
+        "trace": "ef66ae5cc55d4da1afa18ea65ded789b",
+        "tokens": [],
+        "selected": "original"
+      },
+      "lead": {
+        "answer": {
+          "a": "Mewfen Red Line",
+          "b": "Mewfen Blue Line"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 177.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Mewfen Red Line",
+          "b": "Mewfen Blue Line"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 177.0
+      }
+    },
+    "p12": {
+      "retry": {
+        "answer": {
+          "a": "外平台",
+          "b": "内平台"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 66.0,
+        "latency": 0.9746882079634815,
+        "trace": "8a0f37f3195a44a5b953ecf6c50c1ca0",
+        "tokens": [
+          130
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "外平台",
+          "b": "内平台"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 66.0
+      },
+      "route": {
+        "answer": {
+          "a": "Pinehatch Outer",
+          "b": "Pinehatch Inner"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 164.0,
+        "latency": 0.00260733300819993,
+        "trace": "f77cf8b3bc6143878de3cab33319e783",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Pinehatch Outer…",
+          "b": "Pinehatch Inner…"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 180.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Pinehatch Outer",
+          "b": "Pinehatch Inner"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 164.0
+      }
+    },
+    "p13": {
+      "retry": {
+        "answer": {
+          "a": "Frostmarsh University South Campus Interchange",
+          "b": "Frostmarsh University North Campus Interchange"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 498.0,
+        "latency": 3.500224082963541,
+        "trace": "e88cd47952cc4787a6fdd6d679430a28",
+        "tokens": [
+          143,
+          239
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Frostmarsh University South Campus Interchange",
+          "b": "Frostmarsh University North Campus Interchange"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 498.0
+      },
+      "route": {
+        "answer": {
+          "a": "Frostmarsh South",
+          "b": "Frostmarsh N"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 179.0,
+        "latency": 0.016881000017747283,
+        "trace": "3f41cabeb13b463c91e292a7da9cd331",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Frostmarsh Uni…",
+          "b": "Frostmarsh Uni…"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 169.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Frostmarsh South",
+          "b": "Frostmarsh N"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 179.0
+      }
+    },
+    "p14": {
+      "retry": {
+        "answer": {
+          "a": "Ivyshoal Ferry Express",
+          "b": "Ivyshoal Ferry Local"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 227.0,
+        "latency": 4.468510208884254,
+        "trace": "343669536a14431e90cd1814915c8a6d",
+        "tokens": [
+          139,
+          233
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Ivyshoal Ferry Express",
+          "b": "Ivyshoal Ferry Local"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 227.0
+      },
+      "route": {
+        "answer": {
+          "a": "Ivyshoal Express",
+          "b": "Ivyshoal Local"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 168.0,
+        "latency": 0.00296691688708961,
+        "trace": "79e745a1788149b2a80f9f23907aa409",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Ivyshoal Ferry E…",
+          "b": "Ivyshoal Ferry L…"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 177.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Ivyshoal Express",
+          "b": "Ivyshoal Local"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 168.0
+      }
+    },
+    "p15": {
+      "retry": {
+        "answer": {
+          "a": "上马洛夫城际客运站",
+          "b": "下马洛夫城际客运站"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 198.0,
+        "latency": 4.913706500083208,
+        "trace": "f740ffef02cf4399a0f1a0d7475ddbc7",
+        "tokens": [
+          144,
+          241
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "上马洛夫城际客运站入口",
+          "b": "下马洛夫城际客运站入口"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 242.0
+      },
+      "route": {
+        "answer": {
+          "a": "Upper Regional",
+          "b": "Lower Regional"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 155.0,
+        "latency": 0.03701941599138081,
+        "trace": "d945a06ea6294b91906316a79938a31c",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Upper Mallowfo…",
+          "b": "Lower Mallowfo…"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 180.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Upper Regional",
+          "b": "Lower Regional"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 155.0
+      }
+    },
+    "p16": {
+      "retry": {
+        "answer": {
+          "a": "Mistdock East",
+          "b": "Mistdock West"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0,
+        "latency": 0.0005009160377085209,
+        "trace": "6d16b911c9b94173afb654575338eef1",
+        "tokens": [],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Mistdock East",
+          "b": "Mistdock West"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0
+      },
+      "route": {
+        "answer": {
+          "a": "Mistdock East",
+          "b": "Mistdock West"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0,
+        "latency": 0.000614207936450839,
+        "trace": "6a42711ee65d499986eb9eaaa14b7dcc",
+        "tokens": [],
+        "selected": "original"
+      },
+      "lead": {
+        "answer": {
+          "a": "Mistdock East",
+          "b": "Mistdock West"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Mistdock East",
+          "b": "Mistdock West"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 149.0
+      }
+    },
+    "p17": {
+      "retry": {
+        "answer": {
+          "a": "202.0",
+          "b": "202.0"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 62.0,
+        "latency": 5.2162857498042285,
+        "trace": "7ad0d43a79854b7e8085127f43332d72",
+        "tokens": [
+          134,
+          227
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "银 Pebblehaven Line",
+          "b": "金 Pebblehaven Line"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 202.0
+      },
+      "route": {
+        "answer": {
+          "a": "Silver Line",
+          "b": "Gold Line"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 101.0,
+        "latency": 1.591364499880001,
+        "trace": "7a068b2843c04682a321605370e50a36",
+        "tokens": [
+          134
+        ],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Silver Pebbleha…",
+          "b": "Gold Pebblehav…"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 175.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Silver Line",
+          "b": "Gold Line"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 101.0
+      }
+    },
+    "p18": {
+      "retry": {
+        "answer": {
+          "a": " Thornquay Canal Exit",
+          "b": " Thornquay Plaza Exit"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 221.0,
+        "latency": 3.9868229581043124,
+        "trace": "38f57c9a91374ecc8a63a6847e7a29f3",
+        "tokens": [
+          134,
+          225
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": " Thornquay Canal Exit",
+          "b": " Thornquay Plaza Exit"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 221.0
+      },
+      "route": {
+        "answer": {
+          "a": "Thornquay Canal",
+          "b": "Thornquay Plaza"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 173.0,
+        "latency": 0.004695084178820252,
+        "trace": "c2f5625fe1aa45719dd0247c09f9fa79",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Thornquay Can…",
+          "b": "Thornquay Plaz…"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 174.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Thornquay Canal",
+          "b": "Thornquay Plaza"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 173.0
+      }
+    },
+    "p19": {
+      "retry": {
+        "answer": {
+          "a": "东瑞沃普站",
+          "b": "西瑞沃普站"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 110.0,
+        "latency": 2.027966083958745,
+        "trace": "391f363f964d4809912dd310c9824c67",
+        "tokens": [
+          134
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "东瑞沃普站",
+          "b": "西瑞沃普站"
+        },
+        "fit": true,
+        "meaning": false,
+        "both": false,
+        "longest": 110.0
+      },
+      "route": {
+        "answer": {
+          "a": "E Rushgrove Stn",
+          "b": "W Rushgrove Stn"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 170.0,
+        "latency": 0.006217374932020903,
+        "trace": "5ea745af13754d1baf5b95fae6b82cd3",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "East Rushgrove…",
+          "b": "West Rushgrove…"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 180.0
+      },
+      "rules": {
+        "answer": {
+          "a": "E Rushgrove Stn",
+          "b": "W Rushgrove Stn"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 170.0
+      }
+    },
+    "p20": {
+      "retry": {
+        "answer": {
+          "a": "Fernspire International Airport Terminal 1",
+          "b": "Fernspire International Airport Terminal 3"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 418.0,
+        "latency": 5.3246778750326484,
+        "trace": "a37d58984b63438f82740a41a9e8809c",
+        "tokens": [
+          148,
+          249
+        ],
+        "selected": null
+      },
+      "once": {
+        "answer": {
+          "a": "Fernspire International Airport Terminal 1",
+          "b": "Fernspire International Airport Terminal 3"
+        },
+        "fit": false,
+        "meaning": true,
+        "both": false,
+        "longest": 418.0
+      },
+      "route": {
+        "answer": {
+          "a": "Fernspire Intl T 1",
+          "b": "Fernspire Intl T 3"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 167.0,
+        "latency": 0.011914582923054695,
+        "trace": "384f02543a9e430fbddd2ae64e9a63a3",
+        "tokens": [],
+        "selected": "core"
+      },
+      "lead": {
+        "answer": {
+          "a": "Fernspire Intern…",
+          "b": "Fernspire Intern…"
+        },
+        "fit": false,
+        "meaning": false,
+        "both": false,
+        "longest": 176.0
+      },
+      "rules": {
+        "answer": {
+          "a": "Fernspire Intl T 1",
+          "b": "Fernspire Intl T 3"
+        },
+        "fit": true,
+        "meaning": true,
+        "both": true,
+        "longest": 167.0
+      }
+    }
+  },
+  "vsRetry": {
+    "gained": [
+      "p02",
+      "p03",
+      "p04",
+      "p05",
+      "p08",
+      "p12",
+      "p13",
+      "p14",
+      "p18",
+      "p19",
+      "p20"
+    ],
+    "lost": []
+  },
+  "vsOnce": {
+    "gained": [],
+    "lost": []
+  },
+  "vsRules": {
+    "gained": [],
+    "lost": []
+  }
+}

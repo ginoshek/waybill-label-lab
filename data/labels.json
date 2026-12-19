@@ -1,0 +1,309 @@
+[
+  {
+    "id": "p01",
+    "common": [
+      "Elmpond",
+      "Elm Pond"
+    ],
+    "a_need": [
+      "2",
+      "Two",
+      "G2"
+    ],
+    "b_need": [
+      "4",
+      "Four",
+      "G4"
+    ]
+  },
+  {
+    "id": "p02",
+    "common": [
+      "Juniperhollow",
+      "Juniper Hollow"
+    ],
+    "a_need": [
+      "East",
+      "E"
+    ],
+    "b_need": [
+      "West",
+      "W"
+    ]
+  },
+  {
+    "id": "p03",
+    "common": [
+      "Cloudmoss",
+      "Cloud Moss"
+    ],
+    "a_need": [
+      "North",
+      "N"
+    ],
+    "b_need": [
+      "South",
+      "S"
+    ]
+  },
+  {
+    "id": "p04",
+    "common": [
+      "Birchpool",
+      "Birch Pool"
+    ],
+    "a_need": [
+      "Upper",
+      "Upper Level"
+    ],
+    "b_need": [
+      "Lower",
+      "Lower Level"
+    ]
+  },
+  {
+    "id": "p05",
+    "common": [
+      "Willowquay",
+      "Willow Quay"
+    ],
+    "a_need": [
+      "West",
+      "W"
+    ],
+    "b_need": [
+      "East",
+      "E"
+    ]
+  },
+  {
+    "id": "p06",
+    "common": [
+      "Hazelreach",
+      "Hazel Reach"
+    ],
+    "a_need": [
+      "Garden",
+      "Gardens",
+      "Gdn"
+    ],
+    "b_need": [
+      "Market",
+      "Mkt"
+    ]
+  },
+  {
+    "id": "p07",
+    "common": [
+      "Reedfen",
+      "Reed Fen"
+    ],
+    "a_need": [
+      "North",
+      "N"
+    ],
+    "b_need": [
+      "South",
+      "S"
+    ]
+  },
+  {
+    "id": "p08",
+    "common": [
+      "Larchmere",
+      "Larch Mere"
+    ],
+    "a_need": [
+      "3",
+      "Three",
+      "E3"
+    ],
+    "b_need": [
+      "8",
+      "Eight",
+      "E8"
+    ]
+  },
+  {
+    "id": "p09",
+    "common": [
+      "Cloverwharf",
+      "Clover Wharf"
+    ],
+    "a_need": [
+      "Arrivals",
+      "Arrival",
+      "Arr"
+    ],
+    "b_need": [
+      "Departures",
+      "Departure",
+      "Dep"
+    ]
+  },
+  {
+    "id": "p10",
+    "common": [
+      "Briarwick",
+      "Briar Wick"
+    ],
+    "a_need": [
+      "Inbound",
+      "In",
+      "Inward",
+      "IB"
+    ],
+    "b_need": [
+      "Outbound",
+      "Out",
+      "Outward",
+      "OB"
+    ]
+  },
+  {
+    "id": "p11",
+    "common": [
+      "Mewfen",
+      "Mew Fen"
+    ],
+    "a_need": [
+      "Red"
+    ],
+    "b_need": [
+      "Blue"
+    ]
+  },
+  {
+    "id": "p12",
+    "common": [
+      "Pinehatch",
+      "Pine Hatch"
+    ],
+    "a_need": [
+      "Outer",
+      "Outside"
+    ],
+    "b_need": [
+      "Inner",
+      "Inside"
+    ]
+  },
+  {
+    "id": "p13",
+    "common": [
+      "Frostmarsh",
+      "Frost Marsh"
+    ],
+    "a_need": [
+      "South",
+      "S"
+    ],
+    "b_need": [
+      "North",
+      "N"
+    ]
+  },
+  {
+    "id": "p14",
+    "common": [
+      "Ivyshoal",
+      "Ivy Shoal"
+    ],
+    "a_need": [
+      "Express",
+      "Exp"
+    ],
+    "b_need": [
+      "Local",
+      "Loc"
+    ]
+  },
+  {
+    "id": "p15",
+    "common": [
+      "Mallowford",
+      "Mallow Ford"
+    ],
+    "a_need": [
+      "Upper",
+      "Upper Level"
+    ],
+    "b_need": [
+      "Lower",
+      "Lower Level"
+    ]
+  },
+  {
+    "id": "p16",
+    "common": [
+      "Mistdock",
+      "Mist Dock"
+    ],
+    "a_need": [
+      "East",
+      "E"
+    ],
+    "b_need": [
+      "West",
+      "W"
+    ]
+  },
+  {
+    "id": "p17",
+    "common": [
+      "Pebblehaven",
+      "Pebble Haven"
+    ],
+    "a_need": [
+      "Silver"
+    ],
+    "b_need": [
+      "Gold"
+    ]
+  },
+  {
+    "id": "p18",
+    "common": [
+      "Thornquay",
+      "Thorn Quay"
+    ],
+    "a_need": [
+      "Canal"
+    ],
+    "b_need": [
+      "Plaza"
+    ]
+  },
+  {
+    "id": "p19",
+    "common": [
+      "Rushgrove",
+      "Rush Grove"
+    ],
+    "a_need": [
+      "East",
+      "E"
+    ],
+    "b_need": [
+      "West",
+      "W"
+    ]
+  },
+  {
+    "id": "p20",
+    "common": [
+      "Fernspire",
+      "Fern Spire"
+    ],
+    "a_need": [
+      "1",
+      "One",
+      "T1"
+    ],
+    "b_need": [
+      "3",
+      "Three",
+      "T3"
+    ]
+  }
+]
