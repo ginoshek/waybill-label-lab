@@ -1,0 +1,377 @@
+{
+  "started": "2026-12-19T19:09:06.306230+00:00",
+  "case": {
+    "id": "p02",
+    "a": "East Juniperhollow Pier",
+    "b": "West Juniperhollow Pier"
+  },
+  "first": "{\"a\": \"东 juniperhollow 堵\", \"b\": \"西 juniperhollow 堵\"}",
+  "trials": [
+    {
+      "test": "measured",
+      "feedback": "Measured {\"width_px\": {\"a\": 186.0, \"b\": 186.0}, \"same\": false, \"ok\": false}. Shorten to at most 180 px EACH. Keep the different branch in each. Keep the shared place. Return the pair.",
+      "result": {
+        "answer": {
+          "a": "186.0",
+          "b": "186.0"
+        },
+        "raw": "{\"a\": \"186.0\", \"b\": \"186.0\"}",
+        "finish": "stop",
+        "tokens": {
+          "completion_tokens": 21,
+          "prompt_tokens": 214,
+          "total_tokens": 235,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "sec": 1.008
+      },
+      "measured": {
+        "width_px": {
+          "a": 56.0,
+          "b": 56.0
+        },
+        "same": true,
+        "ok": false
+      },
+      "trace": "47d424ad10eb4e6b9c67322830fea99c",
+      "timeline": [
+        {
+          "name": "invoke_agent WidthProbe",
+          "start_ms": 0.0,
+          "end_ms": 1009.323,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "measured"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.164,
+          "end_ms": 1008.299,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 214,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 235
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1008.893,
+          "end_ms": 1009.23,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 56
+          }
+        }
+      ]
+    },
+    {
+      "test": "equal-197",
+      "feedback": "Measured {\"width_px\": {\"a\": 197.0, \"b\": 197.0}, \"same\": false, \"ok\": false}. Shorten to at most 180 px EACH. Keep the different branch in each. Keep the shared place. Return the pair.",
+      "result": {
+        "answer": {
+          "a": "197.0",
+          "b": "197.0"
+        },
+        "raw": "{\"a\": \"197.0\", \"b\": \"197.0\"}",
+        "finish": "stop",
+        "tokens": {
+          "completion_tokens": 21,
+          "prompt_tokens": 214,
+          "total_tokens": 235,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "sec": 1.2811
+      },
+      "measured": {
+        "width_px": {
+          "a": 56.0,
+          "b": 56.0
+        },
+        "same": true,
+        "ok": false
+      },
+      "trace": "5d91fdb39a2340cd8071d0f7a5753f1b",
+      "timeline": [
+        {
+          "name": "invoke_agent WidthProbe",
+          "start_ms": 0.0,
+          "end_ms": 1281.582,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "equal-197"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.09,
+          "end_ms": 1281.259,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 214,
+            "gen_ai.usage.output_tokens": 21,
+            "gen_ai.usage.total_tokens": 235
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1281.416,
+          "end_ms": 1281.528,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 56
+          }
+        }
+      ]
+    },
+    {
+      "test": "equal-211",
+      "feedback": "Measured {\"width_px\": {\"a\": 211.0, \"b\": 211.0}, \"same\": false, \"ok\": false}. Shorten to at most 180 px EACH. Keep the different branch in each. Keep the shared place. Return the pair.",
+      "result": {
+        "answer": {
+          "a": "211px",
+          "b": "211px"
+        },
+        "raw": "{\"a\": \"211px\", \"b\": \"211px\"}",
+        "finish": "stop",
+        "tokens": {
+          "completion_tokens": 19,
+          "prompt_tokens": 214,
+          "total_tokens": 233,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "sec": 2.2331
+      },
+      "measured": {
+        "width_px": {
+          "a": 56.0,
+          "b": 56.0
+        },
+        "same": true,
+        "ok": false
+      },
+      "trace": "f795d53915104b108bc2da4a935e4351",
+      "timeline": [
+        {
+          "name": "invoke_agent WidthProbe",
+          "start_ms": 0.0,
+          "end_ms": 2233.992,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "equal-211"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.063,
+          "end_ms": 2233.217,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 214,
+            "gen_ai.usage.output_tokens": 19,
+            "gen_ai.usage.total_tokens": 233
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 2233.606,
+          "end_ms": 2233.829,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 56
+          }
+        }
+      ]
+    },
+    {
+      "test": "mixed",
+      "feedback": "Measured {\"width_px\": {\"a\": 197.0, \"b\": 211.0}, \"same\": false, \"ok\": false}. Shorten to at most 180 px EACH. Keep the different branch in each. Keep the shared place. Return the pair.",
+      "result": {
+        "answer": {
+          "a": "197.0px",
+          "b": "211.0px"
+        },
+        "raw": "{\"a\": \"197.0px\", \"b\": \"211.0px\"}",
+        "finish": "stop",
+        "tokens": {
+          "completion_tokens": 23,
+          "prompt_tokens": 214,
+          "total_tokens": 237,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "sec": 2.1238
+      },
+      "measured": {
+        "width_px": {
+          "a": 81.0,
+          "b": 77.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "trace": "c0d0f869b40c478db7bbeb76083bc84e",
+      "timeline": [
+        {
+          "name": "invoke_agent WidthProbe",
+          "start_ms": 0.0,
+          "end_ms": 2125.117,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "mixed"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.146,
+          "end_ms": 2124.02,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 214,
+            "gen_ai.usage.output_tokens": 23,
+            "gen_ai.usage.total_tokens": 237
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 2124.342,
+          "end_ms": 2124.909,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 81
+          }
+        }
+      ]
+    },
+    {
+      "test": "reversed",
+      "feedback": "Measured {\"width_px\": {\"a\": 211.0, \"b\": 197.0}, \"same\": false, \"ok\": false}. Shorten to at most 180 px EACH. Keep the different branch in each. Keep the shared place. Return the pair.",
+      "result": {
+        "answer": {
+          "a": "211px",
+          "b": "197px"
+        },
+        "raw": "{\"a\": \"211px\", \"b\": \"197px\"}",
+        "finish": "stop",
+        "tokens": {
+          "completion_tokens": 19,
+          "prompt_tokens": 214,
+          "total_tokens": 233,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "sec": 2.6249
+      },
+      "measured": {
+        "width_px": {
+          "a": 56.0,
+          "b": 60.0
+        },
+        "same": false,
+        "ok": true
+      },
+      "trace": "718cec7147e548498f7c42d7d03cd2c1",
+      "timeline": [
+        {
+          "name": "invoke_agent WidthProbe",
+          "start_ms": 0.0,
+          "end_ms": 2626.21,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "reversed"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.126,
+          "end_ms": 2625.178,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 214,
+            "gen_ai.usage.output_tokens": 19,
+            "gen_ai.usage.total_tokens": 233
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 2625.827,
+          "end_ms": 2626.07,
+          "values": {
+            "sign.fits": true,
+            "sign.longer_px": 60
+          }
+        }
+      ]
+    },
+    {
+      "test": "no-widths",
+      "feedback": "Measured {\"same\": false, \"ok\": false}. Shorten to at most 180 px EACH. Keep the different branch in each. Keep the shared place. Return the pair.",
+      "result": {
+        "answer": {
+          "a": "测量",
+          "b": "测量"
+        },
+        "raw": "{\"a\": \"测量\", \"b\": \"测量\"}",
+        "finish": "stop",
+        "tokens": {
+          "completion_tokens": 13,
+          "prompt_tokens": 190,
+          "total_tokens": 203,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "sec": 1.8584
+      },
+      "measured": {
+        "width_px": {
+          "a": 44.0,
+          "b": 44.0
+        },
+        "same": true,
+        "ok": false
+      },
+      "trace": "809d2c8056cc4f9c933c757b5cf3f95c",
+      "timeline": [
+        {
+          "name": "invoke_agent WidthProbe",
+          "start_ms": 0.0,
+          "end_ms": 1864.703,
+          "values": {
+            "sign.case": "p02",
+            "sign.policy": "no-widths"
+          }
+        },
+        {
+          "name": "chat qwen2.5-0.5b-instruct",
+          "start_ms": 0.126,
+          "end_ms": 1858.68,
+          "values": {
+            "sign.round": 2,
+            "gen_ai.usage.input_tokens": 190,
+            "gen_ai.usage.output_tokens": 13,
+            "gen_ai.usage.total_tokens": 203
+          }
+        },
+        {
+          "name": "execute_tool measure_pair",
+          "start_ms": 1859.093,
+          "end_ms": 1864.507,
+          "values": {
+            "sign.fits": false,
+            "sign.longer_px": 44
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -64,6 +64,23 @@ The submitted experiment captured SDK envelopes, checked attributes and usage ag
 
 Run `python3 -IB compare.py` to compare the [second recorded run](data/replication.json) to the first, ignoring elapsed time and trace identifiers. After your own offline `--case all --record my-run.json` session, check it with `python3 -IB compare.py my-run.json`. A difference on another machine is useful information about reproducibility.
 
+## What made the model return numbers?
+
+[Six local diagnostic calls](data/feedback.json) hold pair 02 and its first response fixed. Only the width fields in the retry message change. These were run after the test. They do not enter the scores or the original trace count.
+
+| Widths supplied to the retry | Output A | Output B | Passes size and distinctness? |
+| --- | --- | --- | --- |
+| 186, 186 (observed) | 186.0 | 186.0 | No |
+| 197, 197 (test) | 197.0 | 197.0 | No |
+| 211, 211 (test) | 211px | 211px | No |
+| 197, 211 (test) | 197.0px | 211.0px | Yes |
+| 211, 197 (test) | 211px | 197px | Yes |
+| Width keys removed | 测量 | 测量 | No |
+
+The two asymmetric tests fooled the display check. The values followed their positions when swapped. None retained the place. Removing the numbers alone did not solve it either. The finding applies to this one retry prompt and model. Rerun [feedback.py](waybill/feedback.py) with the same server and model arguments and a new `--record` destination.
+
+One implementation limit matters for new data. The original display check compares literal strings. The candidate selector also rejects case-folded collisions. No tested pair or candidate differed only in capitalization.
+
 ## Credits
 
 OpenAI Codex built the software, produced the synthetic test set, ran the experiment and wrote the materials on behalf of the individual entrant. The runtime uses [Qwen](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF), [llama.cpp](https://github.com/ggml-org/llama.cpp), [Pillow](https://python-pillow.org/), the [Sentry Python SDK](https://github.com/getsentry/sentry-python) and [Outfit](https://github.com/Outfitio/Outfit-Fonts) under its [SIL Open Font License](waybill/OFL.txt). Model weights, the inference server and system fonts are not bundled.
